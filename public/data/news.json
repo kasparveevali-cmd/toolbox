@@ -1,40 +1,40 @@
 {
-  "updatedAt": "2026-11-30T08:40:56.427Z",
+  "updatedAt": "2026-11-30T23:24:50.012Z",
   "items": [
     {
       "category": "Eesti",
-      "title": "Päi kandideerib SDE ridades Tartus, Märks Isamaa ridades Harju- ja Raplamaal",
-      "summary": "Endine siseministri nõunik ja praegune Tehnopoli teaduspargi kaitsetehnoloogia valdkonnajuht Vootele Päi kandideerib 2027. aasta riigikogu valimistel Sotsiaaldemokraatliku Erakonna nimekirjas Tartus.",
+      "title": "Eesti Rahvuslased ja Konservatiivid valisid uue nime ning juhatuse",
+      "summary": "Eesti Rahvuslased ja Konservatiivid valisid pühapäeval toimunud üldkoosolekul uueks nimeks Erakond ERK ja uueks esimeheks Paul Puustusmaa.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610210794/pai-kandideerib-sde-ridades-tartus-marks-isamaa-ridades-harju-ja-raplamaal",
-      "publishedAt": "2026-11-30T06:03:00.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "Maailm / Euroopa",
-      "title": "Rast tõusis teise laskumisega võitjaks, Shiffrin jõudis uue tähiseni",
-      "summary": "Šveitsi mäesuusataja Camille Rast võitis Ameerika Ühendriikides Killingtonis toimunud slaalomi maailmakarikaetapi (1.40,93), edestades Lara Colturit (Albaania; +0,09) ja Mikaela Shiffrinit (USA; +0,59).",
-      "source": "ERR",
-      "url": "https://sport.err.ee/1610210956/rast-tousis-teise-laskumisega-voitjaks-shiffrin-joudis-uue-tahiseni",
-      "publishedAt": "2026-11-30T08:17:00.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "Varia",
-      "title": "Tasuline tarkvara taandab autoomaniku rentniku rolli",
-      "summary": "Hinnanguliselt sisaldab üheksa uut autot kümnest võrgupõhiseid tarkvarafunktsioone ning kuni veerand neist lukustab osa omadusi lisatasu taha.",
-      "source": "ERR Novaator",
-      "url": "https://novaator.err.ee/1610210959/tasuline-tarkvara-taandab-autoomaniku-rentniku-rolli",
-      "publishedAt": "2026-11-30T08:17:00.000Z",
+      "url": "https://www.err.ee/1610211568/eesti-rahvuslased-ja-konservatiivid-valisid-uue-nime-ning-juhatuse",
+      "publishedAt": "2026-11-30T20:45:00.000Z",
       "summaryMode": "rss"
     },
     {
       "category": "USA turud",
-      "title": "Sõja 1739. päev. Ukraina ründas Samara oblasti naftataristut",
-      "summary": "Venemaal Samara oblastis puhkes Samara nafta liinitootmis- ja dispetšerjaamas Ukraina droonirünnaku järel ulatuslik tulekahju. Ööl vastu 28. novembrit ründas Ukraina droonidega ka Venemaa Rostovi oblastit ja tabas esialgsetel andmetel Novošahtinski naftatöötlemistehase lähiümbrust.",
+      "title": "Eksperdid prognoosivad majanduskasvu jätkumist",
+      "summary": "Majandusanalüütikute sõnul näitavad märgid, et praegune majanduskasv jätkub ka tulevikus. Majanduse üldpilt on praegu nende sõnul tugev.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610209855/soja-1739-paev-ukraina-rundas-samara-oblasti-naftataristut",
-      "publishedAt": "2026-11-28T05:00:00.000Z",
+      "url": "https://www.err.ee/1610211373/eksperdid-prognoosivad-majanduskasvu-jatkumist",
+      "publishedAt": "2026-11-30T16:43:00.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "Maailm / Euroopa",
+      "title": "Soome kapten: meie flegmaatilisus oli viirus, mis hakkas kiirelt levima",
+      "summary": "Eesti korvpallikoondis üllatas esmaspäeva õhtul võõrsil Soome meeskonda 88:63 võiduga. Viimati alistas Eesti põhjanaabrid 2003. aastal.",
+      "source": "ERR",
+      "url": "https://sport.err.ee/1610211571/soome-kapten-meie-flegmaatilisus-oli-viirus-mis-hakkas-kiirelt-levima",
+      "publishedAt": "2026-11-30T20:52:00.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "Varia",
+      "title": "Viik: tehisaru eiravad ülikoolid loovutavad oma koha tehnoloogiahiidudele",
+      "summary": "Kui ülikoolid tehisaru arenguga sammu ei pea, haaravad kõrghariduse enda kätte tehnoloogiahiiud, tõdes Tallinna Ülikooli endine rektor ja filosoofiaprofessor Tõnu Viik. Siis õpetavad noori ja väljastavad diplomeid vaid üksikud ettevõtted, nagu OpenAI, Claude ja Amazon.",
+      "source": "ERR Novaator",
+      "url": "https://novaator.err.ee/1610211016/viik-tehisaru-eiravad-ulikoolid-loovutavad-oma-koha-tehnoloogiahiidudele",
+      "publishedAt": "2026-11-30T10:14:00.000Z",
       "summaryMode": "rss"
     }
   ],

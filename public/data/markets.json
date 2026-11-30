@@ -1,32 +1,32 @@
 {
-  "updatedAt": "2026-11-30T08:40:56.838Z",
+  "updatedAt": "2026-11-30T23:24:50.862Z",
   "indices": [
     {
       "id": "sp500",
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "close": 7297.490234375,
-      "changePct": 1.5970202713969872,
-      "sessionDate": "2026-11-27",
-      "fetchedAt": "2026-11-30T08:40:56.834Z"
+      "close": 7344.72998046875,
+      "changePct": 0.6473423680819268,
+      "sessionDate": "2026-11-30",
+      "fetchedAt": "2026-11-30T23:24:50.861Z"
     },
     {
       "id": "nasdaq100",
       "name": "Nasdaq-100",
       "symbol": "^NDX",
-      "close": 26726.390625,
-      "changePct": 2.608718212857175,
-      "sessionDate": "2026-11-27",
-      "fetchedAt": "2026-11-30T08:40:56.831Z"
+      "close": 27065.431640625,
+      "changePct": 1.2685626741826495,
+      "sessionDate": "2026-11-30",
+      "fetchedAt": "2026-11-30T23:24:50.855Z"
     },
     {
       "id": "dow",
       "name": "Dow Jones",
       "symbol": "^DJI",
-      "close": 50774.94140625,
-      "changePct": 1.1796679882632555,
-      "sessionDate": "2026-11-27",
-      "fetchedAt": "2026-11-30T08:40:56.821Z"
+      "close": 50823.73046875,
+      "changePct": 0.09608886026994945,
+      "sessionDate": "2026-11-30",
+      "fetchedAt": "2026-11-30T23:24:50.859Z"
     },
     {
       "id": "eurostoxx50",
@@ -35,7 +35,7 @@
       "close": 6089.2001953125,
       "changePct": 1.2379580503236287,
       "sessionDate": "2026-11-27",
-      "fetchedAt": "2026-11-30T08:40:56.794Z"
+      "fetchedAt": "2026-11-30T23:24:50.856Z"
     },
     {
       "id": "dax",
@@ -44,16 +44,16 @@
       "close": 25441.240234375,
       "changePct": 0.8951657840928551,
       "sessionDate": "2026-11-27",
-      "fetchedAt": "2026-11-30T08:40:56.826Z"
+      "fetchedAt": "2026-11-30T23:24:50.857Z"
     },
     {
       "id": "nikkei225",
       "name": "Nikkei 225",
       "symbol": "^N225",
-      "close": 60070.75,
-      "changePct": 2.3158149104553605,
-      "sessionDate": "2026-11-30",
-      "fetchedAt": "2026-11-30T08:40:56.824Z"
+      "close": 58711.109375,
+      "changePct": 2.1077685577608696,
+      "sessionDate": "2026-11-27",
+      "fetchedAt": "2026-11-30T23:24:50.220Z"
     },
     {
       "id": "omxtallinn",
@@ -62,7 +62,7 @@
       "close": 2229.25,
       "changePct": 0.1586016814037805,
       "sessionDate": "2026-11-27",
-      "fetchedAt": "2026-11-30T08:40:56.836Z"
+      "fetchedAt": "2026-11-30T23:24:50.860Z"
     }
   ]
 }
