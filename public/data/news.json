@@ -1,13 +1,31 @@
 {
-  "updatedAt": "2026-11-30T23:24:50.012Z",
+  "updatedAt": "2026-12-01T16:05:22.975Z",
   "items": [
     {
       "category": "Eesti",
-      "title": "Eesti Rahvuslased ja Konservatiivid valisid uue nime ning juhatuse",
-      "summary": "Eesti Rahvuslased ja Konservatiivid valisid pühapäeval toimunud üldkoosolekul uueks nimeks Erakond ERK ja uueks esimeheks Paul Puustusmaa.",
+      "title": "Kell 21.40 \"Esimeses stuudios\" Gert Raudsep",
+      "summary": "Pühapäeval kõlasid Estonia laval lubadused langetada kultuuri käibemaksu ja tagada vabakutselistele ravikindlustus. Esmaspäeval ütles rahandusminister, et kultuurikongressi formaat oli enesepettus. Mida on kultuuriinimestel põhjust uskuda?",
       "source": "ERR",
-      "url": "https://www.err.ee/1610211568/eesti-rahvuslased-ja-konservatiivid-valisid-uue-nime-ning-juhatuse",
-      "publishedAt": "2026-11-30T20:45:00.000Z",
+      "url": "https://www.err.ee/1610212249/kell-21-40-esimeses-stuudios-gert-raudsep",
+      "publishedAt": "2026-12-01T13:24:00.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "Maailm / Euroopa",
+      "title": "LR-i kuldsarjas ilmus täiendatud Saki novellikogu \"Sredni Vashtar ja teisi jutte\"",
+      "summary": "Loomingu Raamatukogu kuldsarjas ilmus Briti kirjaniku ja ajakirjaniku Saki novellikogu \"Sredni Vashtar ja teisi jutte\", mille on kokku pannud ja inglise keelest tõlkinud Anne Lange ja Katrin Kern.",
+      "source": "ERR",
+      "url": "https://kultuur.err.ee/1610212387/lr-i-kuldsarjas-ilmus-taiendatud-saki-novellikogu-sredni-vashtar-ja-teisi-jutte",
+      "publishedAt": "2026-12-01T15:56:00.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "Varia",
+      "title": "Meelis Friedenthal: milleks ülikool, milleks inimene?",
+      "summary": "Ülikoolide seadused on algusest peale katsunud peletada eemale krokodille, et ei peaks jooksu pealt asju tegema, ja luua niisuguse koha, kus on võimalik lugeda luulet keset sõda.",
+      "source": "ERR Novaator",
+      "url": "https://www.err.ee/1610212192/meelis-friedenthal-milleks-ulikool-milleks-inimene",
+      "publishedAt": "2026-12-01T12:31:00.000Z",
       "summaryMode": "rss"
     },
     {
@@ -17,24 +35,6 @@
       "source": "ERR",
       "url": "https://www.err.ee/1610211373/eksperdid-prognoosivad-majanduskasvu-jatkumist",
       "publishedAt": "2026-11-30T16:43:00.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "Maailm / Euroopa",
-      "title": "Soome kapten: meie flegmaatilisus oli viirus, mis hakkas kiirelt levima",
-      "summary": "Eesti korvpallikoondis üllatas esmaspäeva õhtul võõrsil Soome meeskonda 88:63 võiduga. Viimati alistas Eesti põhjanaabrid 2003. aastal.",
-      "source": "ERR",
-      "url": "https://sport.err.ee/1610211571/soome-kapten-meie-flegmaatilisus-oli-viirus-mis-hakkas-kiirelt-levima",
-      "publishedAt": "2026-11-30T20:52:00.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "Varia",
-      "title": "Viik: tehisaru eiravad ülikoolid loovutavad oma koha tehnoloogiahiidudele",
-      "summary": "Kui ülikoolid tehisaru arenguga sammu ei pea, haaravad kõrghariduse enda kätte tehnoloogiahiiud, tõdes Tallinna Ülikooli endine rektor ja filosoofiaprofessor Tõnu Viik. Siis õpetavad noori ja väljastavad diplomeid vaid üksikud ettevõtted, nagu OpenAI, Claude ja Amazon.",
-      "source": "ERR Novaator",
-      "url": "https://novaator.err.ee/1610211016/viik-tehisaru-eiravad-ulikoolid-loovutavad-oma-koha-tehnoloogiahiidudele",
-      "publishedAt": "2026-11-30T10:14:00.000Z",
       "summaryMode": "rss"
     }
   ],
