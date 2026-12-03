@@ -1,40 +1,40 @@
 {
-  "updatedAt": "2026-12-02T13:53:01.979Z",
+  "updatedAt": "2026-12-03T16:34:54.300Z",
   "items": [
     {
       "category": "Eesti",
-      "title": "Valitsus kutsub kuni 245 reservväelast lisaõppekogunemisele Okas 26-1",
-      "summary": "Kaitseväe juhataja ettepanekul otsustas valitsus kutsuda 3. detsembrist 7. detsembrini toimuvale lisaõppekogunemisele diviisi lühimaa õhutõrjepatarei, õhuväe lennubaasi ja Kaitseliidu Lääne maakaitseringkonna allüksuste koosseisu arvatud reservväelased.",
+      "title": "Kõlvart Repsi kandideerimisest: see pole premeerimine, vaid isegi karistus",
+      "summary": "Riigikogu valimistel kandideerimine pole premeerimine, vaid isegi karistus, sest iga poliitik peab vastutama oma vigade eest, rääkis Keskerakonna esimees Mihhail Kõlvart Mailis Repsi poliitikasse naasmisest.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610213296/valitsus-kutsub-kuni-245-reservvaelast-lisaoppekogunemisele-okas-26-1",
-      "publishedAt": "2026-12-02T13:24:00.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "Maailm / Euroopa",
-      "title": "Prantsusmaa tsentristlikud jõud pole leidnud vastust populistide tõusule",
-      "summary": "Veebiväljaanne Politico kirjutab, et Prantsusmaa tsentristlikel jõududel on üha keerulisem leida tugevat presidendikandidaati, kes suudaks järgmisel kevadel toimuvatel valimistel heita kinda populistlikele kandidaatidele.",
-      "source": "ERR",
-      "url": "https://www.err.ee/1610213314/prantsusmaa-tsentristlikud-joud-pole-leidnud-vastust-populistide-tousule",
-      "publishedAt": "2026-12-02T13:46:00.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "Varia",
-      "title": "Gaia teleskoop tõi avalikkuse ette ajaloo täpseima Linnutee 3D-kaardi",
-      "summary": "Euroopa Kosmoseagentuur (ESA) avaldas kolmapäeval Gaia kosmoseteleskoobi andmekogu neljanda versiooni, mis koondab üle 400 terabaidi jagu vaatlusi 2,8 miljardi tähe ja teiste taevakehade kohta.",
-      "source": "ERR Novaator",
-      "url": "https://novaator.err.ee/1610213095/gaia-teleskoop-toi-avalikkuse-ette-ajaloo-tapseima-linnutee-3d-kaardi",
-      "publishedAt": "2026-12-02T11:58:00.000Z",
+      "url": "https://www.err.ee/1610214691/kolvart-repsi-kandideerimisest-see-pole-premeerimine-vaid-isegi-karistus",
+      "publishedAt": "2026-12-03T15:09:00.000Z",
       "summaryMode": "rss"
     },
     {
       "category": "USA turud",
-      "title": "Eksperdid prognoosivad majanduskasvu jätkumist",
-      "summary": "Majandusanalüütikute sõnul näitavad märgid, et praegune majanduskasv jätkub ka tulevikus. Majanduse üldpilt on praegu nende sõnul tugev.",
+      "title": "Trump ja Alijev tugevdasid USA-Aserbaidžaani suhteid",
+      "summary": "USA president Donald Trump ja Aserbaidžaani president Ilham Alijev kiitsid teisipäeval Valges Majas toimunud kohtumisel heaks harta, mille eesmärk on tihendada kahe riigi vahelisi kaitsealaseid, majandus- ja poliitilisi sidemeid ning kaotada aastakümneid kehtinud piirangud USA abile Aserbaidžaanile.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610211373/eksperdid-prognoosivad-majanduskasvu-jatkumist",
-      "publishedAt": "2026-11-30T16:43:00.000Z",
+      "url": "https://www.err.ee/1610214226/trump-ja-alijev-tugevdasid-usa-aserbaidzaani-suhteid",
+      "publishedAt": "2026-12-03T10:37:00.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "Maailm / Euroopa",
+      "title": "Times: Briti pataljoni Eestisse tulek lükkub kehva lahinguvalmiduse tõttu edasi",
+      "summary": "Ajaleht The Times kirjutab, et ligi 500 sõdurist koosnev Duke of Lancasteri rügemendi 1. pataljon ei läbinud lahinguvalmiduse testi. Seetõttu lükkub pataljoni Eestisse saabumine 2027. aastast 2028. aastasse, selle asemel saadetakse Eestisse Šoti kuningliku rügemendi 2. pataljon.",
+      "source": "ERR",
+      "url": "https://www.err.ee/1610214745/times-briti-pataljoni-eestisse-tulek-lukkub-kehva-lahinguvalmiduse-tottu-edasi",
+      "publishedAt": "2026-12-03T16:01:00.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "Varia",
+      "title": "Maali Tars: väikekeel sunnib tükkhaaval lugevat tehisaru rohkem pingutama",
+      "summary": "Keelemudelid tükeldavad eestikeelse teksti ingliskeelsest rohkemateks osadeks, mis kergitab nii energiakulu kui ka teenuse hinda, kirjutab Eesti Keele Instituudi andmeteadlane Maali Tars. Olukorda võiks parandada avalikud keeleandmed, kodumaine mudel EstLLM ja uued mudeliarhitektuurid.",
+      "source": "ERR Novaator",
+      "url": "https://novaator.err.ee/1610214466/maali-tars-vaikekeel-sunnib-tukkhaaval-lugevat-tehisaru-rohkem-pingutama",
+      "publishedAt": "2026-12-03T13:51:00.000Z",
       "summaryMode": "rss"
     }
   ],
