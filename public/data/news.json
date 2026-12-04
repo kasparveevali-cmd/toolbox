@@ -1,13 +1,31 @@
 {
-  "updatedAt": "2026-12-04T09:40:53.679Z",
+  "updatedAt": "2026-12-04T19:03:59.342Z",
   "items": [
     {
       "category": "Eesti",
-      "title": "Jüristo loobub SALK-i juhtimisest",
-      "summary": "Sihtasutuse Liberaalne Kodanik ehk SALK-i kauaaegne juht Tarmo Jüristo loobub sihtasutuse juhtimisest ja hakkab edaspidi töötama peamiselt väljaspool Eestit.",
+      "title": "Võrklaev tunnistas, et avaldas Teini kohta valeväiteid",
+      "summary": "Reformierakonna saadik Mart Võrklaev väitis mullu, et Eesti 200 liige Tanel Tein lubas hasartmängumaksu eelnõu vastuvõtmata jätmise korral koalitsiooni lõhkuda. Võrklaev pidi reedel nõudekirja tõttu tunnistama, et avaldas koalitsioonikaaslase Teini kohta valeväiteid.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610215405/juristo-loobub-salk-i-juhtimisest",
-      "publishedAt": "2026-12-04T05:19:00.000Z",
+      "url": "https://www.err.ee/1610216113/vorklaev-tunnistas-et-avaldas-teini-kohta-valevaiteid",
+      "publishedAt": "2026-12-04T18:01:00.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "Maailm / Euroopa",
+      "title": "Vassiljev MM-i loosist: maailmameistriga mängimine on eriline sündmus",
+      "summary": "Esmakordselt võrkpalli maailmameistrivõistlustele pääsenud Eesti meeskond kohtub finaalturniiril alagrupis tiitlikaitsja Itaalia, Kanada ja Tšehhiga.",
+      "source": "ERR",
+      "url": "https://sport.err.ee/1610216119/vassiljev-mm-i-loosist-maailmameistriga-mangimine-on-eriline-sundmus",
+      "publishedAt": "2026-12-04T18:06:00.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "Varia",
+      "title": "Emakakaelavähki haigestumine väheneb, teised HPV-ga seotud vähid sagenevad",
+      "summary": "Eestis on emakakaelavähki haigestumus alates 2012. aastast vähenenud, samal ajal on naiste seas suurenenud suu-neelu- ja pärakuvähki haigestumus, selgub uuringust.",
+      "source": "ERR Novaator",
+      "url": "https://novaator.err.ee/1610215687/emakakaelavahki-haigestumine-vaheneb-teised-hpv-ga-seotud-vahid-sagenevad",
+      "publishedAt": "2026-12-04T11:15:00.000Z",
       "summaryMode": "rss"
     },
     {
@@ -17,24 +35,6 @@
       "source": "ERR",
       "url": "https://www.err.ee/1610214787/vance-keskendub-voimaliku-presidendikampaania-eel-majanduspopulismile",
       "publishedAt": "2026-12-03T17:19:00.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "Maailm / Euroopa",
-      "title": "Venemaa tuumarelvade uurimiskeskuse õnnetuses hukkus viis inimest",
-      "summary": "Venemaa tuumauuringute keskuses toimus neljapäeva õhtul õnnetus, milles hukkus viis keskuse töötajat, teatas Venemaa eriolukordade ministeerium reedel.",
-      "source": "ERR",
-      "url": "https://www.err.ee/1610215615/venemaa-tuumarelvade-uurimiskeskuse-onnetuses-hukkus-viis-inimest",
-      "publishedAt": "2026-12-04T09:18:00.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "Varia",
-      "title": "Äärmuslik kuumus kahandab mageveevarusid järsult ka niisketes piirkondades",
-      "summary": "Kuigi kliimateooria järgi peaks soojenev õhk tooma rohkem vihma ja veeringet kiirendama, kuivasid maailma jõed ja järved rekordkuumadel 2023. ja 2024. aastal ootamatult kokku. Värskest uuringus selgub, et äärmuslik kuumus võib mageveevarusid järsult vähendada isegi niisketes piirkondades.",
-      "source": "ERR Novaator",
-      "url": "https://novaator.err.ee/1610212426/aarmuslik-kuumus-kahandab-mageveevarusid-jarsult-ka-niisketes-piirkondades",
-      "publishedAt": "2026-12-04T07:15:00.000Z",
       "summaryMode": "rss"
     }
   ],
