@@ -1,40 +1,40 @@
 {
-  "updatedAt": "2026-12-03T16:34:54.300Z",
+  "updatedAt": "2026-12-04T09:40:53.679Z",
   "items": [
     {
       "category": "Eesti",
-      "title": "Kõlvart Repsi kandideerimisest: see pole premeerimine, vaid isegi karistus",
-      "summary": "Riigikogu valimistel kandideerimine pole premeerimine, vaid isegi karistus, sest iga poliitik peab vastutama oma vigade eest, rääkis Keskerakonna esimees Mihhail Kõlvart Mailis Repsi poliitikasse naasmisest.",
+      "title": "Jüristo loobub SALK-i juhtimisest",
+      "summary": "Sihtasutuse Liberaalne Kodanik ehk SALK-i kauaaegne juht Tarmo Jüristo loobub sihtasutuse juhtimisest ja hakkab edaspidi töötama peamiselt väljaspool Eestit.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610214691/kolvart-repsi-kandideerimisest-see-pole-premeerimine-vaid-isegi-karistus",
-      "publishedAt": "2026-12-03T15:09:00.000Z",
+      "url": "https://www.err.ee/1610215405/juristo-loobub-salk-i-juhtimisest",
+      "publishedAt": "2026-12-04T05:19:00.000Z",
       "summaryMode": "rss"
     },
     {
       "category": "USA turud",
-      "title": "Trump ja Alijev tugevdasid USA-Aserbaidžaani suhteid",
-      "summary": "USA president Donald Trump ja Aserbaidžaani president Ilham Alijev kiitsid teisipäeval Valges Majas toimunud kohtumisel heaks harta, mille eesmärk on tihendada kahe riigi vahelisi kaitsealaseid, majandus- ja poliitilisi sidemeid ning kaotada aastakümneid kehtinud piirangud USA abile Aserbaidžaanile.",
+      "title": "Vance keskendub võimaliku presidendikampaania eel majanduspopulismile",
+      "summary": "Ajaleht The Wall Street Journal kirjutab, et USA asepresident JD Vance valmistub presidendivalimisteks ning pööras pilgu majandusliku populismi poole.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610214226/trump-ja-alijev-tugevdasid-usa-aserbaidzaani-suhteid",
-      "publishedAt": "2026-12-03T10:37:00.000Z",
+      "url": "https://www.err.ee/1610214787/vance-keskendub-voimaliku-presidendikampaania-eel-majanduspopulismile",
+      "publishedAt": "2026-12-03T17:19:00.000Z",
       "summaryMode": "rss"
     },
     {
       "category": "Maailm / Euroopa",
-      "title": "Times: Briti pataljoni Eestisse tulek lükkub kehva lahinguvalmiduse tõttu edasi",
-      "summary": "Ajaleht The Times kirjutab, et ligi 500 sõdurist koosnev Duke of Lancasteri rügemendi 1. pataljon ei läbinud lahinguvalmiduse testi. Seetõttu lükkub pataljoni Eestisse saabumine 2027. aastast 2028. aastasse, selle asemel saadetakse Eestisse Šoti kuningliku rügemendi 2. pataljon.",
+      "title": "Venemaa tuumarelvade uurimiskeskuse õnnetuses hukkus viis inimest",
+      "summary": "Venemaa tuumauuringute keskuses toimus neljapäeva õhtul õnnetus, milles hukkus viis keskuse töötajat, teatas Venemaa eriolukordade ministeerium reedel.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610214745/times-briti-pataljoni-eestisse-tulek-lukkub-kehva-lahinguvalmiduse-tottu-edasi",
-      "publishedAt": "2026-12-03T16:01:00.000Z",
+      "url": "https://www.err.ee/1610215615/venemaa-tuumarelvade-uurimiskeskuse-onnetuses-hukkus-viis-inimest",
+      "publishedAt": "2026-12-04T09:18:00.000Z",
       "summaryMode": "rss"
     },
     {
       "category": "Varia",
-      "title": "Maali Tars: väikekeel sunnib tükkhaaval lugevat tehisaru rohkem pingutama",
-      "summary": "Keelemudelid tükeldavad eestikeelse teksti ingliskeelsest rohkemateks osadeks, mis kergitab nii energiakulu kui ka teenuse hinda, kirjutab Eesti Keele Instituudi andmeteadlane Maali Tars. Olukorda võiks parandada avalikud keeleandmed, kodumaine mudel EstLLM ja uued mudeliarhitektuurid.",
+      "title": "Äärmuslik kuumus kahandab mageveevarusid järsult ka niisketes piirkondades",
+      "summary": "Kuigi kliimateooria järgi peaks soojenev õhk tooma rohkem vihma ja veeringet kiirendama, kuivasid maailma jõed ja järved rekordkuumadel 2023. ja 2024. aastal ootamatult kokku. Värskest uuringus selgub, et äärmuslik kuumus võib mageveevarusid järsult vähendada isegi niisketes piirkondades.",
       "source": "ERR Novaator",
-      "url": "https://novaator.err.ee/1610214466/maali-tars-vaikekeel-sunnib-tukkhaaval-lugevat-tehisaru-rohkem-pingutama",
-      "publishedAt": "2026-12-03T13:51:00.000Z",
+      "url": "https://novaator.err.ee/1610212426/aarmuslik-kuumus-kahandab-mageveevarusid-jarsult-ka-niisketes-piirkondades",
+      "publishedAt": "2026-12-04T07:15:00.000Z",
       "summaryMode": "rss"
     }
   ],
