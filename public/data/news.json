@@ -1,22 +1,31 @@
 {
-  "updatedAt": "2026-12-05T02:26:54.219Z",
+  "updatedAt": "2026-12-05T13:20:52.379Z",
   "items": [
     {
       "category": "Eesti",
-      "title": "Tartu Ülikooli raamatukogus avati tualettpaberi ümbriste näitus",
-      "summary": "Filosoof Leo Luks on veerandsaja aasta jooksul kogunud üle 1400 tualettpaberi ümbrise 70 riigist. Haruldaste ja meeldejäävate motiividega ümbriste kõrval on oma koha leidnud ka maailmapoliitilisi muresid peegeldavad leiud, mis on nüüd nähtaval ka Tartu Ülikooli raamatukogus.",
+      "title": "Eesti ja Prantsusmaa süvendavad koostööd Euroopa kaitsmiseks hübriidohtude eest",
+      "summary": "Reedel võtsid Prantsusmaa ning Eesti, Läti ja Leedu vastu ühisavalduse, millega kinnitatakse valmisolekut süvendada koostööd vaenulike hübriidtegevuste tuvastamisel, heidutamisel ja tõrjumisel.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610216155/tartu-ulikooli-raamatukogus-avati-tualettpaberi-umbriste-naitus",
-      "publishedAt": "2026-12-04T19:30:00.000Z",
+      "url": "https://www.err.ee/1610216488/eesti-ja-prantsusmaa-suvendavad-koostood-euroopa-kaitsmiseks-hubriidohtude-eest",
+      "publishedAt": "2026-12-05T12:16:00.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "USA turud",
+      "title": "Euroopa plaanib uusi piiranguid Vene varilaevastikule",
+      "summary": "Euroopa riikide välisministrid leppisid reedel Pariisis kokku, et suurendavad Venemaa varilaevastikku kuuluvate laevade kinnipidamist ning tõhustavad koostööd, et takistada Venemaal selliste laevade abil naftatulude teenimist ja sõja tõttu kiratseva majanduse käigushoidmist.",
+      "source": "ERR",
+      "url": "https://www.err.ee/1610216470/euroopa-plaanib-uusi-piiranguid-vene-varilaevastikule",
+      "publishedAt": "2026-12-05T11:08:00.000Z",
       "summaryMode": "rss"
     },
     {
       "category": "Maailm / Euroopa",
-      "title": "Eesti saalihokikoondis alustab Tamperes MM-finaalturniiri",
-      "summary": "Eesti meeste saalihokikoondis osaleb 5.-13. detsembrini Soomes Tamperes toimuvatel maailmameistrivõistlustel. Laupäeval algaval suurturniiril kuulub Eesti C-alagruppi, kus minnakse vastamisi Singapuri, Tai ja Sloveenia koondistega.",
+      "title": "Üle saja Eestis sündinud mehe on langenud Ukrainas Venemaa eest sõdides",
+      "summary": "Hukkunute seas oli vähemalt kaks Eesti kodanikku ja veel mitu meest, kellel oli säilinud side Eestiga, vahendab Delfi.",
       "source": "ERR",
-      "url": "https://sport.err.ee/1610216203/eesti-saalihokikoondis-alustab-tamperes-mm-finaalturniiri",
-      "publishedAt": "2026-12-04T21:09:00.000Z",
+      "url": "https://www.err.ee/1610216515/ule-saja-eestis-sundinud-mehe-on-langenud-ukrainas-venemaa-eest-sodides",
+      "publishedAt": "2026-12-05T13:13:00.000Z",
       "summaryMode": "rss"
     },
     {
@@ -26,15 +35,6 @@
       "source": "ERR Novaator",
       "url": "https://novaator.err.ee/1610215687/emakakaelavahki-haigestumine-vaheneb-teised-hpv-ga-seotud-vahid-sagenevad",
       "publishedAt": "2026-12-04T11:15:00.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "USA turud",
-      "title": "Vance keskendub võimaliku presidendikampaania eel majanduspopulismile",
-      "summary": "Ajaleht The Wall Street Journal kirjutab, et USA asepresident JD Vance valmistub presidendivalimisteks ning pööras pilgu majandusliku populismi poole.",
-      "source": "ERR",
-      "url": "https://www.err.ee/1610214787/vance-keskendub-voimaliku-presidendikampaania-eel-majanduspopulismile",
-      "publishedAt": "2026-12-03T17:19:00.000Z",
       "summaryMode": "rss"
     }
   ],
