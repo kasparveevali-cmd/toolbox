@@ -1,13 +1,31 @@
 {
-  "updatedAt": "2026-12-06T03:15:25.867Z",
+  "updatedAt": "2026-12-06T13:30:11.035Z",
   "items": [
     {
       "category": "Eesti",
-      "title": "Jõulukaardid valmisid Tartus ligi sajandivanuse trükipressi abil",
-      "summary": "Tartus asuvas trüki- ja paberikunstikeskuses sai iga soovija valmistada endale jõulupostkaardi, kasutades selleks ligi saja aasta vanust Bostoni trükipressi.",
+      "title": "Endine Toila vallavanem kandideerib sotside ridades riigikokku",
+      "summary": "Jõhvi vallavolikogu aseesimees, pikaaegne Toila vallavanem ja tunnustatud omavalitsustegelane Eve East liitub Sotsiaaldemokraatliku Erakonnaga ning kandideerib eesootavatel riigikogu valimistel Ida-Virumaal.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610216611/joulukaardid-valmisid-tartus-ligi-sajandivanuse-trukipressi-abil",
-      "publishedAt": "2026-12-05T19:55:00.000Z",
+      "url": "https://www.err.ee/1610216893/endine-toila-vallavanem-kandideerib-sotside-ridades-riigikokku",
+      "publishedAt": "2026-12-06T11:11:00.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "Maailm / Euroopa",
+      "title": "Prantsusmaa noored nõuavad valimisõigust 16. eluaastast",
+      "summary": "Pärast kuid kestnud meeleavaldusi paremate õppetingimuste nimel soovivad mõned Prantsusmaa gümnaasiumiõpilased seadusemuudatust, mis võimaldaks hääletamist alates 16. eluaastast.",
+      "source": "ERR",
+      "url": "https://www.err.ee/1610216941/prantsusmaa-noored-nouavad-valimisoigust-16-eluaastast",
+      "publishedAt": "2026-12-06T13:28:00.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "Varia",
+      "title": "Järva vald seljatas teise astme kohtus haridus- ja teadusministeeriumi",
+      "summary": "Järva vald seljatas teise astme kohtus haridus- ja teadusministeeriumi, kes määras vallale sunniraha, kuna vallale kuuluvas Aravete koolis pole piisavalt nõutava haridusega ja vajalike kutseoskustega õpetajaid.",
+      "source": "ERR",
+      "url": "https://www.err.ee/1610216851/jarva-vald-seljatas-teise-astme-kohtus-haridus-ja-teadusministeeriumi",
+      "publishedAt": "2026-12-06T11:02:00.000Z",
       "summaryMode": "rss"
     },
     {
@@ -17,24 +35,6 @@
       "source": "ERR",
       "url": "https://www.err.ee/1610216470/euroopa-plaanib-uusi-piiranguid-vene-varilaevastikule",
       "publishedAt": "2026-12-05T11:08:00.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "Maailm / Euroopa",
-      "title": "Jefimova: kaalu ja massi on natuke rohkem vaja, et vees kiiremini edasi liikuda",
-      "summary": "Ujumise lühiraja maailmameistrivõistlustel Pekingis jõudis Eneli Jefimova 50 meetri rinnuliujumises pühapäevasesse finaali. Väga lähedal oli finaalikohale ka Egle Salu.",
-      "source": "ERR",
-      "url": "https://sport.err.ee/1610216620/jefimova-kaalu-ja-massi-on-natuke-rohkem-vaja-et-vees-kiiremini-edasi-liikuda",
-      "publishedAt": "2026-12-05T20:11:00.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "Varia",
-      "title": "Zooloog: paanikasse aetud orav või rebane võib inimest valusalt hammustada",
-      "summary": "Zooloog Uudo Timm rääkis Vikerraadios, et vabas looduses pole meil ühtegi loomaliiki, kes ründaks esimesena inimest, kui inimene jääb loomaga kohtudes rahulikuks.",
-      "source": "ERR",
-      "url": "https://eeter.err.ee/1610214385/zooloog-paanikasse-aetud-orav-voi-rebane-voib-inimest-valusalt-hammustada",
-      "publishedAt": "2026-12-05T12:05:00.000Z",
       "summaryMode": "rss"
     }
   ],
