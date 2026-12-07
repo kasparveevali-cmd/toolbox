@@ -1,40 +1,40 @@
 {
-  "updatedAt": "2026-12-07T03:30:22.259Z",
+  "updatedAt": "2026-12-07T15:22:15.334Z",
   "items": [
     {
       "category": "Eesti",
-      "title": "Tallinna loomaaia endised direktorid paluvad koondamisteated tagasi võtta",
-      "summary": "Loomaaia personalimuudatused seavad ohtu nii personali kui ka külastajate turvalisuse ning loomade tervise, märkisid Tallinna loomaaia endised direktorid Mati Kaal ja Tiit Maran kirjas Tallinna linnavolikogu esimehele Mihhail Kõlvartile ja linnapea Peeter Raudsepale.",
+      "title": "Meelis Eskola jäi vägistamises lõplikult süüdi",
+      "summary": "Riigikohus otsustas mitte võtta menetlusse DJ Meelis Eskola kaebust Tallinna ringkonnakohtu oktoobrikuisele otsusele, mis mõistis Eskolale vägistamise eest kolmeaastase reaalse vanglakaristuse. Eskola kohtuasja on eri kohtuastmed arutanud neli aastat.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610217073/tallinna-loomaaia-endised-direktorid-paluvad-koondamisteated-tagasi-votta",
-      "publishedAt": "2026-12-06T19:39:00.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "Maailm / Euroopa",
-      "title": "Luik: Poola võiks Ukraina kohal Vene raketid alla tulistada",
-      "summary": "Poola peaks raketid ja droonid juba Ukraina kohal alla tulistama, kuid see on poolakate otsus ja NATO-s pole sel teemal konsensust, rääkis endine Eesti suursaadik NATO juures Jüri Luik saates \"Ukraina stuudio\".",
-      "source": "ERR",
-      "url": "https://www.err.ee/1610217091/luik-poola-voiks-ukraina-kohal-vene-raketid-alla-tulistada",
-      "publishedAt": "2026-12-06T21:25:00.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "Varia",
-      "title": "Emakakaelavähki haigestumine väheneb, teised HPV-ga seotud vähid sagenevad",
-      "summary": "Eestis on emakakaelavähki haigestumus alates 2012. aastast vähenenud, samal ajal on naiste seas suurenenud suu-neelu- ja pärakuvähki haigestumus, selgub uuringust.",
-      "source": "ERR Novaator",
-      "url": "https://novaator.err.ee/1610215687/emakakaelavahki-haigestumine-vaheneb-teised-hpv-ga-seotud-vahid-sagenevad",
-      "publishedAt": "2026-12-04T11:15:00.000Z",
+      "url": "https://www.err.ee/1610217784/meelis-eskola-jai-vagistamises-loplikult-suudi",
+      "publishedAt": "2026-12-07T13:37:00.000Z",
       "summaryMode": "rss"
     },
     {
       "category": "USA turud",
-      "title": "Euroopa plaanib uusi piiranguid Vene varilaevastikule",
-      "summary": "Euroopa riikide välisministrid leppisid reedel Pariisis kokku, et suurendavad Venemaa varilaevastikku kuuluvate laevade kinnipidamist ning tõhustavad koostööd, et takistada Venemaal selliste laevade abil naftatulude teenimist ja sõja tõttu kiratseva majanduse käigushoidmist.",
+      "title": "Tesla ja SpaceX loobusid ühinemiskõnelustest",
+      "summary": "Maailma rikkaima inimese Elon Muski juhitavad tehnoloogiaettevõtted Tesla ja SpaceX lõpetasid mitu kuud kestnud ühinemisläbirääkimised, kuna ei jõudnud kokkuleppele tehingu väärtuses ega muudes tingimustes.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610216470/euroopa-plaanib-uusi-piiranguid-vene-varilaevastikule",
-      "publishedAt": "2026-12-05T11:08:00.000Z",
+      "url": "https://www.err.ee/1610217775/tesla-ja-spacex-loobusid-uhinemiskonelustest",
+      "publishedAt": "2026-12-07T13:16:00.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "Maailm / Euroopa",
+      "title": "Euroopa Liidu digikukkur peaks muutma isikutuvastamise lihtsamaks",
+      "summary": "Euroopa Liit valmistab ette digitaalset identiteedikukrut, mis peaks muutma isikutuvastamise ja dokumentide kasutamise lihtsamaks kogu Euroopas.",
+      "source": "ERR",
+      "url": "https://www.err.ee/1610217854/euroopa-liidu-digikukkur-peaks-muutma-isikutuvastamise-lihtsamaks",
+      "publishedAt": "2026-12-07T15:15:01.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "Varia",
+      "title": "Tänavavalgustus ja trollivõrk aitaks lahendada elektriautode laadimismuret",
+      "summary": "Linnade tänavavalgustuse ja elektritranspordi kaablid seisavad praegu poole ööpäevast jõude.",
+      "source": "ERR Novaator",
+      "url": "https://novaator.err.ee/1610217529/tanavavalgustus-ja-trollivork-aitaks-lahendada-elektriautode-laadimismuret",
+      "publishedAt": "2026-12-07T09:22:00.000Z",
       "summaryMode": "rss"
     }
   ],
