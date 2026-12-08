@@ -1,13 +1,31 @@
 {
-  "updatedAt": "2026-12-07T15:22:15.334Z",
+  "updatedAt": "2026-12-08T05:01:34.497Z",
   "items": [
     {
       "category": "Eesti",
-      "title": "Meelis Eskola jäi vägistamises lõplikult süüdi",
-      "summary": "Riigikohus otsustas mitte võtta menetlusse DJ Meelis Eskola kaebust Tallinna ringkonnakohtu oktoobrikuisele otsusele, mis mõistis Eskolale vägistamise eest kolmeaastase reaalse vanglakaristuse. Eskola kohtuasja on eri kohtuastmed arutanud neli aastat.",
+      "title": "Eesti saatis esimest korda pärast piiri sulgemist Vene kodaniku riigist välja",
+      "summary": "Politsei- ja piirivalveamet saatis eelmisel reedel Eestist Venemaale välja siin vanglakaristust kandnud Venemaa kodaniku.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610217784/meelis-eskola-jai-vagistamises-loplikult-suudi",
-      "publishedAt": "2026-12-07T13:37:00.000Z",
+      "url": "https://www.err.ee/1610218258/eesti-saatis-esimest-korda-parast-piiri-sulgemist-vene-kodaniku-riigist-valja",
+      "publishedAt": "2026-12-08T04:25:00.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "Maailm / Euroopa",
+      "title": "Putin lubas võtta eraandmekeskused riigi kontrolli alla",
+      "summary": "Venemaa režiimi juht Vladimir Putin allkirjastas esmaspäeval määruse, mis lubab võimudel võtta ajutise riikliku halduse alla eraomandis andmekeskused, kui nende operaatorid ei broneeri 10 protsenti oma võimsusest valitsuse määratud teenustele, teatas sõltumatu Vene väljaanne IStories.",
+      "source": "ERR",
+      "url": "https://www.err.ee/1610218261/putin-lubas-votta-eraandmekeskused-riigi-kontrolli-alla",
+      "publishedAt": "2026-12-08T04:37:00.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "Varia",
+      "title": "Maaülikooli teadlased kasvatavad puhastatud dušiveega kalu ja köögivilju",
+      "summary": "Eesti Maaülikooli teadlased said tööle akvapoonikasüsteemid, kus kasutatakse kalade ja taimede samas veeringluses kasvatamiseks puhastatud duši-, sademe- või heitvett. Teadlaste sõnul tunti lahenduste vastu suurt huvi ka novembri keskel toimunud ÜRO kliimakonverentsil.",
+      "source": "ERR Novaator",
+      "url": "https://novaator.err.ee/1610217391/maaulikooli-teadlased-kasvatavad-puhastatud-dusiveega-kalu-ja-koogivilju",
+      "publishedAt": "2026-12-08T04:17:00.000Z",
       "summaryMode": "rss"
     },
     {
@@ -17,24 +35,6 @@
       "source": "ERR",
       "url": "https://www.err.ee/1610217775/tesla-ja-spacex-loobusid-uhinemiskonelustest",
       "publishedAt": "2026-12-07T13:16:00.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "Maailm / Euroopa",
-      "title": "Euroopa Liidu digikukkur peaks muutma isikutuvastamise lihtsamaks",
-      "summary": "Euroopa Liit valmistab ette digitaalset identiteedikukrut, mis peaks muutma isikutuvastamise ja dokumentide kasutamise lihtsamaks kogu Euroopas.",
-      "source": "ERR",
-      "url": "https://www.err.ee/1610217854/euroopa-liidu-digikukkur-peaks-muutma-isikutuvastamise-lihtsamaks",
-      "publishedAt": "2026-12-07T15:15:01.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "Varia",
-      "title": "Tänavavalgustus ja trollivõrk aitaks lahendada elektriautode laadimismuret",
-      "summary": "Linnade tänavavalgustuse ja elektritranspordi kaablid seisavad praegu poole ööpäevast jõude.",
-      "source": "ERR Novaator",
-      "url": "https://novaator.err.ee/1610217529/tanavavalgustus-ja-trollivork-aitaks-lahendada-elektriautode-laadimismuret",
-      "publishedAt": "2026-12-07T09:22:00.000Z",
       "summaryMode": "rss"
     }
   ],
