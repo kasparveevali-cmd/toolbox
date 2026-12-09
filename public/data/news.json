@@ -1,22 +1,31 @@
 {
-  "updatedAt": "2026-12-08T18:27:26.045Z",
+  "updatedAt": "2026-12-09T04:47:31.887Z",
   "items": [
     {
       "category": "Eesti",
-      "title": "Õiglase ülemineku fondi miljonid eurod ootavad ümberjaotamist",
-      "summary": "Ida-Virumaa ettevõtete ja omavalitsuste hinnangul on õiglase ülemineku fondis kümneid miljoneid eurosid, mis võivadki jääda kasutamata. Fondi juhtkomisjonilt oodatakse vahendite kiiret ümberjaotamist.",
+      "title": "Kilk: uued elektrijaamad Eestisse odavat elektrit ei too",
+      "summary": "Eleringi juht Kalle Kilk tõdes saates \"Esimene stuudio\", et Eestisse ei kerki soodsat elektrit tootvaid elektrijaamu. Tuulikud langetavad hinda vaid tuulistel hetkedel, gaasielekter püsib aga keskmisest börsihinnast kallim.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610218966/oiglase-ulemineku-fondi-miljonid-eurod-ootavad-umberjaotamist",
-      "publishedAt": "2026-12-08T16:45:00.000Z",
+      "url": "https://www.err.ee/1610219125/kilk-uued-elektrijaamad-eestisse-odavat-elektrit-ei-too",
+      "publishedAt": "2026-12-08T20:47:00.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "USA turud",
+      "title": "Saudi Araabia naftarikkust sümboliseeriv pilvelõhkuja sattus rünnaku alla",
+      "summary": "Jeemeni huthi mässulised ründasid kolmapäeva varahommikul Saudi Araabia pealinnas Ar-Riyadis asuvat ikoonilist Kingdom Toweri pilvelõhkujat.",
+      "source": "ERR",
+      "url": "https://www.err.ee/1610219296/saudi-araabia-naftarikkust-sumboliseeriv-pilvelohkuja-sattus-runnaku-alla",
+      "publishedAt": "2026-12-09T04:42:00.000Z",
       "summaryMode": "rss"
     },
     {
       "category": "Maailm / Euroopa",
-      "title": "Jefimova: mõnikord läheks külma basseini asemel pigem mullivanni!",
-      "summary": "Äsja lühirajaujumise maailmameistrivõistlustel 50 meetri rinnulidistantsil hõbeda võitnud Eneli Jefimova rääkis ETV saatele \"Ringvaade\", et medalini aitas ta ujumise eel pea mõtetest vabastamine.",
+      "title": "Droonirünnaku järel süttis Venemaal Krasnodaris asuv naftahoidla",
+      "summary": "Väljaanne Ukrainska Pravda vahendab, et Venemaal Krasnodari krais asuvas Dinskaja külas toimusid plahvatused. Sotsiaalmeediakanalid teatasid, et droonirünnaku tagajärjel süttis piirkonnas asuv naftahoidla.",
       "source": "ERR",
-      "url": "https://sport.err.ee/1610219035/jefimova-monikord-laheks-kulma-basseini-asemel-pigem-mullivanni",
-      "publishedAt": "2026-12-08T18:23:00.000Z",
+      "url": "https://www.err.ee/1610219290/droonirunnaku-jarel-suttis-venemaal-krasnodaris-asuv-naftahoidla",
+      "publishedAt": "2026-12-09T03:53:00.000Z",
       "summaryMode": "rss"
     },
     {
@@ -26,15 +35,6 @@
       "source": "ERR Novaator",
       "url": "https://novaator.err.ee/1610218510/uliopilaste-teaduspreemiad-laksid-vaimse-tervise-ja-paikeseenergia-uurijatele",
       "publishedAt": "2026-12-08T14:40:00.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "USA turud",
-      "title": "Tesla ja SpaceX loobusid ühinemiskõnelustest",
-      "summary": "Maailma rikkaima inimese Elon Muski juhitavad tehnoloogiaettevõtted Tesla ja SpaceX lõpetasid mitu kuud kestnud ühinemisläbirääkimised, kuna ei jõudnud kokkuleppele tehingu väärtuses ega muudes tingimustes.",
-      "source": "ERR",
-      "url": "https://www.err.ee/1610217775/tesla-ja-spacex-loobusid-uhinemiskonelustest",
-      "publishedAt": "2026-12-07T13:16:00.000Z",
       "summaryMode": "rss"
     }
   ],
