@@ -1,40 +1,40 @@
 {
-  "updatedAt": "2026-12-09T20:59:11.466Z",
+  "updatedAt": "2026-12-10T10:24:46.250Z",
   "items": [
     {
       "category": "Eesti",
-      "title": "Tallinnas kiputakse taaskasutuseks mõeldud asju kuritarvitama",
-      "summary": "Pealinnas on hakatud taaskasutuseks mõeldud asju kuritarvitama. Ringmajanduskeskus ei taha usaldusel põhinevat teenust karmima kontrolliga piirata ning loodab, et inimesed hakkavad ise reeglitest kinni pidama.",
+      "title": "Kaupo Rosin jätkab välisluureameti juhina",
+      "summary": "Valitsus kinnitas neljapäevasel istungil kaitseministri ettepanekul välisluureameti peadirektori Kaupo Rosina ametiaja pikendamise teiseks ametiajaks. Eelnevalt kuulas valitsus ära ka riigikogu julgeolekuasutuste järelevalve erikomisjoni arvamuse.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610219950/tallinnas-kiputakse-taaskasutuseks-moeldud-asju-kuritarvitama",
-      "publishedAt": "2026-12-09T19:15:00.000Z",
+      "url": "https://www.err.ee/1610220517/kaupo-rosin-jatkab-valisluureameti-juhina",
+      "publishedAt": "2026-12-10T09:50:00.000Z",
       "summaryMode": "rss"
     },
     {
       "category": "USA turud",
-      "title": "Inimkond kogub rohkem intellekti, kui oskab oma elu heaks pöörata",
-      "summary": "Microsofti juht Satya Nadella hoiatab, et tehisintellektil põhinev majandus vajab läbimurrete asemel pragmaatilisi rakendusi. Ilma nendeta ehitavad ettevõtted justkui raudteid, mis ei vii kuhugi, vahendab R2 tehnikakommentaaris Kristjan Port.",
-      "source": "ERR Novaator",
-      "url": "https://novaator.err.ee/1610219590/inimkond-kogub-rohkem-intellekti-kui-oskab-oma-elu-heaks-poorata",
-      "publishedAt": "2026-12-09T10:44:00.000Z",
+      "title": "USA keskpank tõstis Trumpi survet eirates baasintressimäära",
+      "summary": "USA Föderaalreserv eiras president Donald Trumpi survet ja otsustas kolmapäeval tõsta oma baasintressimäära. Keskpank andis ka mõista, et järgmisel aastal on tõenäoliselt oodata veel intressitõuse.",
+      "source": "ERR",
+      "url": "https://www.err.ee/1610220256/usa-keskpank-tostis-trumpi-survet-eirates-baasintressimaara",
+      "publishedAt": "2026-12-10T06:12:00.000Z",
       "summaryMode": "rss"
     },
     {
       "category": "Maailm / Euroopa",
-      "title": "Bigbank/Kalev kaotas võõras saalis Kosovo klubile",
-      "summary": "Bigbank/Kalev kaotas kolmapäeval FIBA Euroopa karikasarjas võõrsil Kosovo klubile Bashkimi 109:116 (27:27, 22:24, 27:31, 33:34).",
+      "title": "Suurtormid võivad kergitada Lääne-Eestis veetaset eeldatust märksa rohkem",
+      "summary": "Tallinna Tehnikaülikooli teadlaste analüüs osutab, et Läänemere veetaseme mudelid alahindavad Lääne-Eesti saarte poolsajandi tormide tõusuvett kuni 65 sentimeetri võrra, jättes arvestamata randa murduvate lainete tekitatud veetõusuga. Mudelite prognoosid võivad lahkneda tegelikkusest ka Soome lahes.",
       "source": "ERR",
-      "url": "https://sport.err.ee/1610220061/bigbank-kalev-kaotas-vooras-saalis-kosovo-klubile",
-      "publishedAt": "2026-12-09T20:40:00.000Z",
+      "url": "https://novaator.err.ee/1610220409/suurtormid-voivad-kergitada-laane-eestis-veetaset-eeldatust-marksa-rohkem",
+      "publishedAt": "2026-12-10T08:32:00.000Z",
       "summaryMode": "rss"
     },
     {
       "category": "Varia",
-      "title": "Teaduste Akadeemia sai juurde viis akadeemikut",
-      "summary": "Teaduste akadeemia üldkogu valis kolmapäeval toimunud valimistel enda ridadesse viis uut akadeemikut. Filosoofia valdkonna akadeemiku valimine luhtus, sest kumbki kandidaat ei saanud vajalikku hulka hääli.",
+      "title": "Tehnoloogia tõrjub lähisuhetest emotsionaalse ja inimliku vestluse",
+      "summary": "Kui Saudi Araabia kohtud saadavad naistele lahutusteate tekstisõnumiga läbipaistvuse nimel, siis läänes aitab kaasaegne tehnoloogia inimestel üha enam ebamugava vestluse eest põgeneda, nendib R2 tehnikakommentaaris Kristjan Port.",
       "source": "ERR Novaator",
-      "url": "https://novaator.err.ee/1610219851/teaduste-akadeemia-sai-juurde-viis-akadeemikut",
-      "publishedAt": "2026-12-09T15:27:00.000Z",
+      "url": "https://novaator.err.ee/1610220385/tehnoloogia-torjub-lahisuhetest-emotsionaalse-ja-inimliku-vestluse",
+      "publishedAt": "2026-12-10T07:56:00.000Z",
       "summaryMode": "rss"
     }
   ],
