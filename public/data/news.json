@@ -1,40 +1,40 @@
 {
-  "updatedAt": "2026-12-11T05:53:09.331Z",
+  "updatedAt": "2026-12-11T23:31:46.398Z",
   "items": [
     {
       "category": "Eesti",
-      "title": "Aaviksoo: sisulist debatti poliitikas jääb aina vähemaks ja see hästi ei lõppe",
-      "summary": "Eestis on poliitika iga valimistsükliga muutumas populistlikumaks, sisulist debatti jääb aina vähemaks ning see ei saa hästi lõppeda, ütles \"Esimeses stuudios akadeemik Jaak Aaviksoo.",
+      "title": "Toomkiriku võlvlage saab imetleda ka pealtpoolt",
+      "summary": "Tallinna ajaloolist Toomkirikut külastades saab imetleda kiriku võlvlage. \"Aktuaalne kaamera\" vaatas, millised näevad võlvid välja pealtpoolt.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610221384/aaviksoo-sisulist-debatti-poliitikas-jaab-aina-vahemaks-ja-see-hasti-ei-loppe",
-      "publishedAt": "2026-12-10T20:45:00.000Z",
+      "url": "https://www.err.ee/1610222593/toomkiriku-volvlage-saab-imetleda-ka-pealtpoolt",
+      "publishedAt": "2026-12-11T19:37:00.000Z",
       "summaryMode": "rss"
     },
     {
       "category": "USA turud",
-      "title": "USA inflatsioon oli novembris 3,7 protsenti",
-      "summary": "USA-s kasvasid novembris hinnad aastatagusega võrreldes 3,7 protsenti, selgus neljapäeval avaldatud ametlikest andmetest. Oktoobris oli aastane hinnakasv USA-s neli protsenti.",
+      "title": "Ukraina droonirünnakud andsid Venemaa naftatootmisele valusa hoobi",
+      "summary": "Rahvusvahelise Energiaagentuuri (IEA) andmetel langes Venemaa naftatoodang novembris Ukraina droonirünnakute tõttu ligi üheksa protsenti.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610221324/usa-inflatsioon-oli-novembris-3-7-protsenti",
-      "publishedAt": "2026-12-10T17:46:00.000Z",
+      "url": "https://www.err.ee/1610222533/ukraina-droonirunnakud-andsid-venemaa-naftatootmisele-valusa-hoobi",
+      "publishedAt": "2026-12-11T17:21:00.000Z",
       "summaryMode": "rss"
     },
     {
       "category": "Maailm / Euroopa",
-      "title": "Ukraina korraldas õhurünnaku Leningradi oblastile",
-      "summary": "Ukraina korraldas ööl vastu reedet õhurünnaku Venemaa Leningradi oblastis asuvate sihtmärkide vastu. Venemaa ründas neljapäeva õhtul ja ööl vastu reedet Kiievit ja selle ümbrust mitmes laines ballistiliste rakettidega, tappes Kiievi oblastis vähemalt kaks inimest, teatasid võimud.",
+      "title": "Euroopa Liidu liikmesriikide ministrid kogunesid arutama ETS-i reformi",
+      "summary": "Euroopa Liidu liikmesriikide ministrid kogunesid reedel Brüsselis, et kokku leppida heitkogustega kauplemise süsteemi (ETS) reformis. Viimased vaidlused võivad venida laupäeva öösse. Eesti jaoks on kõige tähtsam erand põlevkiviõlile.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610221813/ukraina-korraldas-ohurunnaku-leningradi-oblastile",
-      "publishedAt": "2026-12-11T03:54:00.000Z",
+      "url": "https://www.err.ee/1610222578/euroopa-liidu-liikmesriikide-ministrid-kogunesid-arutama-ets-i-reformi",
+      "publishedAt": "2026-12-11T19:05:00.000Z",
       "summaryMode": "rss"
     },
     {
       "category": "Varia",
-      "title": "Uus tööriist valib isejuhtiva auto tarkvarale sobivad simulaatorikatsed",
-      "summary": "Isejuhtiva auto juhtimistarkvara saab simulaatoris korduvalt proovile panna, kuid kõiki võimalikke liiklusolukordi ei jõua läbi mängida ka arvutis.",
+      "title": "Doktoritöö: aadli mälestused maalisid Eesti baltisakslastest ühekülgse pildi",
+      "summary": "Pagulasmemuaaridest võib jääda mulje, et Eesti iseseisvus tõukas baltisakslased vaesusesse ja eestlastest eraldatud maailma.",
       "source": "ERR Novaator",
-      "url": "https://novaator.err.ee/1610220694/uus-tooriist-valib-isejuhtiva-auto-tarkvarale-sobivad-simulaatorikatsed",
-      "publishedAt": "2026-12-10T12:35:00.000Z",
+      "url": "https://novaator.err.ee/1610222065/doktoritoo-aadli-malestused-maalisid-eesti-baltisakslastest-uhekulgse-pildi",
+      "publishedAt": "2026-12-11T09:31:00.000Z",
       "summaryMode": "rss"
     }
   ],
