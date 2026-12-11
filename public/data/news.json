@@ -1,40 +1,40 @@
 {
-  "updatedAt": "2026-12-10T10:24:46.250Z",
+  "updatedAt": "2026-12-11T05:53:09.331Z",
   "items": [
     {
       "category": "Eesti",
-      "title": "Kaupo Rosin jätkab välisluureameti juhina",
-      "summary": "Valitsus kinnitas neljapäevasel istungil kaitseministri ettepanekul välisluureameti peadirektori Kaupo Rosina ametiaja pikendamise teiseks ametiajaks. Eelnevalt kuulas valitsus ära ka riigikogu julgeolekuasutuste järelevalve erikomisjoni arvamuse.",
+      "title": "Aaviksoo: sisulist debatti poliitikas jääb aina vähemaks ja see hästi ei lõppe",
+      "summary": "Eestis on poliitika iga valimistsükliga muutumas populistlikumaks, sisulist debatti jääb aina vähemaks ning see ei saa hästi lõppeda, ütles \"Esimeses stuudios akadeemik Jaak Aaviksoo.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610220517/kaupo-rosin-jatkab-valisluureameti-juhina",
-      "publishedAt": "2026-12-10T09:50:00.000Z",
+      "url": "https://www.err.ee/1610221384/aaviksoo-sisulist-debatti-poliitikas-jaab-aina-vahemaks-ja-see-hasti-ei-loppe",
+      "publishedAt": "2026-12-10T20:45:00.000Z",
       "summaryMode": "rss"
     },
     {
       "category": "USA turud",
-      "title": "USA keskpank tõstis Trumpi survet eirates baasintressimäära",
-      "summary": "USA Föderaalreserv eiras president Donald Trumpi survet ja otsustas kolmapäeval tõsta oma baasintressimäära. Keskpank andis ka mõista, et järgmisel aastal on tõenäoliselt oodata veel intressitõuse.",
+      "title": "USA inflatsioon oli novembris 3,7 protsenti",
+      "summary": "USA-s kasvasid novembris hinnad aastatagusega võrreldes 3,7 protsenti, selgus neljapäeval avaldatud ametlikest andmetest. Oktoobris oli aastane hinnakasv USA-s neli protsenti.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610220256/usa-keskpank-tostis-trumpi-survet-eirates-baasintressimaara",
-      "publishedAt": "2026-12-10T06:12:00.000Z",
+      "url": "https://www.err.ee/1610221324/usa-inflatsioon-oli-novembris-3-7-protsenti",
+      "publishedAt": "2026-12-10T17:46:00.000Z",
       "summaryMode": "rss"
     },
     {
       "category": "Maailm / Euroopa",
-      "title": "Suurtormid võivad kergitada Lääne-Eestis veetaset eeldatust märksa rohkem",
-      "summary": "Tallinna Tehnikaülikooli teadlaste analüüs osutab, et Läänemere veetaseme mudelid alahindavad Lääne-Eesti saarte poolsajandi tormide tõusuvett kuni 65 sentimeetri võrra, jättes arvestamata randa murduvate lainete tekitatud veetõusuga. Mudelite prognoosid võivad lahkneda tegelikkusest ka Soome lahes.",
+      "title": "Ukraina korraldas õhurünnaku Leningradi oblastile",
+      "summary": "Ukraina korraldas ööl vastu reedet õhurünnaku Venemaa Leningradi oblastis asuvate sihtmärkide vastu. Venemaa ründas neljapäeva õhtul ja ööl vastu reedet Kiievit ja selle ümbrust mitmes laines ballistiliste rakettidega, tappes Kiievi oblastis vähemalt kaks inimest, teatasid võimud.",
       "source": "ERR",
-      "url": "https://novaator.err.ee/1610220409/suurtormid-voivad-kergitada-laane-eestis-veetaset-eeldatust-marksa-rohkem",
-      "publishedAt": "2026-12-10T08:32:00.000Z",
+      "url": "https://www.err.ee/1610221813/ukraina-korraldas-ohurunnaku-leningradi-oblastile",
+      "publishedAt": "2026-12-11T03:54:00.000Z",
       "summaryMode": "rss"
     },
     {
       "category": "Varia",
-      "title": "Tehnoloogia tõrjub lähisuhetest emotsionaalse ja inimliku vestluse",
-      "summary": "Kui Saudi Araabia kohtud saadavad naistele lahutusteate tekstisõnumiga läbipaistvuse nimel, siis läänes aitab kaasaegne tehnoloogia inimestel üha enam ebamugava vestluse eest põgeneda, nendib R2 tehnikakommentaaris Kristjan Port.",
+      "title": "Uus tööriist valib isejuhtiva auto tarkvarale sobivad simulaatorikatsed",
+      "summary": "Isejuhtiva auto juhtimistarkvara saab simulaatoris korduvalt proovile panna, kuid kõiki võimalikke liiklusolukordi ei jõua läbi mängida ka arvutis.",
       "source": "ERR Novaator",
-      "url": "https://novaator.err.ee/1610220385/tehnoloogia-torjub-lahisuhetest-emotsionaalse-ja-inimliku-vestluse",
-      "publishedAt": "2026-12-10T07:56:00.000Z",
+      "url": "https://novaator.err.ee/1610220694/uus-tooriist-valib-isejuhtiva-auto-tarkvarale-sobivad-simulaatorikatsed",
+      "publishedAt": "2026-12-10T12:35:00.000Z",
       "summaryMode": "rss"
     }
   ],
