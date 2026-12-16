@@ -1,13 +1,31 @@
 {
-  "updatedAt": "2026-12-16T05:57:14.565Z",
+  "updatedAt": "2026-12-16T17:15:05.199Z",
   "items": [
     {
       "category": "Eesti",
-      "title": "Indrek Saar naaseb poliitikasse",
-      "summary": "Näitleja, endine kultuuriminister ja teatrijuht, Sotsiaaldemokraatliku Erakonna liige Indrek Saar, kes praeguse valimistsükli vahele jättis, kandideerib eelolevatel riigikogu valimistel Lääne-Virumaal.",
+      "title": "Lasnamäe kaklustest põgenenud nohikust sirgus maailma AI-oraakel",
+      "summary": "Avalikkuse eest hoiduv miljardär Jaan Tallinn tantsib salaja suurlinnade tänavatel ja keeldub Eesti meedia intervjuudest. \"Pealtnägija\" portree avab mehe, kes usub, et tehisaru võib inimkonna lähiaastatel hävitada.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610225674/indrek-saar-naaseb-poliitikasse",
-      "publishedAt": "2026-12-16T05:25:00.000Z",
+      "url": "https://www.err.ee/1610226295/lasnamae-kaklustest-pogenenud-nohikust-sirgus-maailma-ai-oraakel",
+      "publishedAt": "2026-12-16T15:41:00.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "Maailm / Euroopa",
+      "title": "Sirje Helme: Raul Meele kaudu tutvustati Eesti kunsti välismaailmale",
+      "summary": "Meie seast lahkus 85-aastasena Eesti graafik, maalikunstnik, kujur, poeet ja installatsioonikunstnik Raul Meel. Kunstiajaloolase Sirje Helme sõnul oli Meel Eesti kunstiuuenduse juhtiv tegelane.",
+      "source": "ERR",
+      "url": "https://kultuur.err.ee/1610226430/sirje-helme-raul-meele-kaudu-tutvustati-eesti-kunsti-valismaailmale",
+      "publishedAt": "2026-12-16T16:58:00.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "Varia",
+      "title": "Läänemere maade viimane näljahäda kasvatas Eestimaal suremust üle 70 protsendi",
+      "summary": "Värske rahvusvaheline kogumik kõrvutab Eesti 1868.–1869. aasta näljahäda teiste Läänemere maadega. Autorid näitavad, et rekordkülma kevade ja põua järel süvendasid kriisi aeglane riigiabi ning maata talurahva napp ostujõud.",
+      "source": "ERR Novaator",
+      "url": "https://novaator.err.ee/1610225980/laanemere-maade-viimane-naljahada-kasvatas-eestimaal-suremust-ule-70-protsendi",
+      "publishedAt": "2026-12-16T09:23:00.000Z",
       "summaryMode": "rss"
     },
     {
@@ -17,24 +35,6 @@
       "source": "ERR",
       "url": "https://www.err.ee/1610225443/toornafta-hinna-langus-on-langetanud-bensiini-ja-diislikutuse-hinda",
       "publishedAt": "2026-12-15T16:45:00.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "Maailm / Euroopa",
-      "title": "Reuters G20 tippkohtumisest: võit Venemaale, soe vastuvõtt Xile ja vähene edu AI reguleerimisel",
-      "summary": "Ameerika Ühendriikides esmaspäeval ja teisipäeval toimunud G20 riikide liidrite tippkohtumine võimaldas Venemaal oma propagandat esitada, kui ei andnud märkimisväärseid tulemusi ei USA ja Hiina kaubandustüli lahendamiseks ega ka tehisintellekti (AI) kasutamisega kaasnevate riskide ohjeldamisel,…",
-      "source": "ERR",
-      "url": "https://www.err.ee/1610225662/reuters-g20-tippkohtumisest-voit-venemaale-soe-vastuvott-xile-ja-vahene-edu-ai-reguleerimisel",
-      "publishedAt": "2026-12-16T05:41:00.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "Varia",
-      "title": "Olle Järv: hargmaised inimesed elavad riikide hallis tsoonis",
-      "summary": "Helsingi Ülikooli teadlane Olle Järv pälvis möödunud nädalal ERC-i väljakujunenud teadlase grandi, et luua Tartu Ülikoolis esimene üleilmne piiriüleste toimepiirkondade andmebaas.",
-      "source": "ERR Novaator",
-      "url": "https://novaator.err.ee/1610225035/olle-jarv-hargmaised-inimesed-elavad-riikide-hallis-tsoonis",
-      "publishedAt": "2026-12-15T12:18:00.000Z",
       "summaryMode": "rss"
     }
   ],
