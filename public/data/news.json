@@ -1,40 +1,40 @@
 {
-  "updatedAt": "2026-12-15T11:26:58.424Z",
+  "updatedAt": "2026-12-16T05:57:14.565Z",
   "items": [
     {
       "category": "Eesti",
-      "title": "Kell 20 \"Impulsis\": kas raviturism on Eestis vältimatu?",
-      "summary": "ETV saates \"Impulss\" arutlevad täna selle üle, kuidas pikkadest ravijärjekordadest tingituna tuleb mööda Eestit arsti juurde sõita, endine sotsiaalminister Karmen Joller, patsientide esindaja Kristel Leif, tervisekassa juhatuse liige Maivi Parv, endine haiglajuht Agris Peedu, Viljandi haigla…",
+      "title": "Indrek Saar naaseb poliitikasse",
+      "summary": "Näitleja, endine kultuuriminister ja teatrijuht, Sotsiaaldemokraatliku Erakonna liige Indrek Saar, kes praeguse valimistsükli vahele jättis, kandideerib eelolevatel riigikogu valimistel Lääne-Virumaal.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610224777/kell-20-impulsis-kas-raviturism-on-eestis-valtimatu",
-      "publishedAt": "2026-12-15T10:11:00.000Z",
+      "url": "https://www.err.ee/1610225674/indrek-saar-naaseb-poliitikasse",
+      "publishedAt": "2026-12-16T05:25:00.000Z",
       "summaryMode": "rss"
     },
     {
       "category": "USA turud",
-      "title": "Inimkond kogub rohkem intellekti, kui oskab oma elu heaks pöörata",
-      "summary": "Microsofti juht Satya Nadella hoiatab, et tehisintellektil põhinev majandus vajab läbimurrete asemel pragmaatilisi rakendusi. Ilma nendeta ehitavad ettevõtted justkui raudteid, mis ei vii kuhugi, vahendab R2 tehnikakommentaaris Kristjan Port.",
-      "source": "ERR Novaator",
-      "url": "https://novaator.err.ee/1610219590/inimkond-kogub-rohkem-intellekti-kui-oskab-oma-elu-heaks-poorata",
-      "publishedAt": "2026-12-09T10:44:00.000Z",
+      "title": "Toornafta hinna langus on langetanud bensiini ja diislikütuse hinda",
+      "summary": "Toornafta hinna langus ja prognoositav ületootmine on mõjunud positiivselt bensiini ja diislikütuse hinnale, mis on viimase pooleteise kuuga langenud 20 kuni 30 senti liitri kohta.",
+      "source": "ERR",
+      "url": "https://www.err.ee/1610225443/toornafta-hinna-langus-on-langetanud-bensiini-ja-diislikutuse-hinda",
+      "publishedAt": "2026-12-15T16:45:00.000Z",
       "summaryMode": "rss"
     },
     {
       "category": "Maailm / Euroopa",
-      "title": "Henri Veermäe lühianimatsioon \"Uka-uka\" valiti Sundance'i filmifestivali programmi",
-      "summary": "Tänavu Annecy'i filmifestivalil esilinastunud Henri Veermäe lühianimatsioon \"Uka-uka\" jätkab oma rahvusvahelist festivalituuri, tuleva aasta jaanuaris jõuab film ka Sundance'i filmifestivali animaprogrammi, kuhu valiti kümme linateost üle maailma.",
+      "title": "Reuters G20 tippkohtumisest: võit Venemaale, soe vastuvõtt Xile ja vähene edu AI reguleerimisel",
+      "summary": "Ameerika Ühendriikides esmaspäeval ja teisipäeval toimunud G20 riikide liidrite tippkohtumine võimaldas Venemaal oma propagandat esitada, kui ei andnud märkimisväärseid tulemusi ei USA ja Hiina kaubandustüli lahendamiseks ega ka tehisintellekti (AI) kasutamisega kaasnevate riskide ohjeldamisel,…",
       "source": "ERR",
-      "url": "https://kultuur.err.ee/1610224858/henri-veermae-luhianimatsioon-uka-uka-valiti-sundance-i-filmifestivali-programmi",
-      "publishedAt": "2026-12-15T11:19:00.000Z",
+      "url": "https://www.err.ee/1610225662/reuters-g20-tippkohtumisest-voit-venemaale-soe-vastuvott-xile-ja-vahene-edu-ai-reguleerimisel",
+      "publishedAt": "2026-12-16T05:41:00.000Z",
       "summaryMode": "rss"
     },
     {
       "category": "Varia",
-      "title": "OpenAI seljatas väidetavalt mitu matemaatika kuulsat probleemi",
-      "summary": "Firma OpenAI avaldas möödunud nädala lõpus mitme uuringu eeltrükid, milles ettevõtte tehisaru kirjeldab mitme kuulsa arvuteooria probleemi tõestust: sh abc- ja laiendatud Riemanni hüpoteesile.",
+      "title": "Olle Järv: hargmaised inimesed elavad riikide hallis tsoonis",
+      "summary": "Helsingi Ülikooli teadlane Olle Järv pälvis möödunud nädalal ERC-i väljakujunenud teadlase grandi, et luua Tartu Ülikoolis esimene üleilmne piiriüleste toimepiirkondade andmebaas.",
       "source": "ERR Novaator",
-      "url": "https://novaator.err.ee/1610224726/openai-seljatas-vaidetavalt-mitu-matemaatika-kuulsat-probleemi",
-      "publishedAt": "2026-12-15T09:46:00.000Z",
+      "url": "https://novaator.err.ee/1610225035/olle-jarv-hargmaised-inimesed-elavad-riikide-hallis-tsoonis",
+      "publishedAt": "2026-12-15T12:18:00.000Z",
       "summaryMode": "rss"
     }
   ],
