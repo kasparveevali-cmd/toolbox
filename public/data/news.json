@@ -1,13 +1,31 @@
 {
-  "updatedAt": "2026-12-17T05:52:50.102Z",
+  "updatedAt": "2026-12-17T13:05:51.950Z",
   "items": [
     {
       "category": "Eesti",
-      "title": "Alender ja Metsoja vaidlesid \"Esimeses stuudios\" kliimaseaduse vajalikkuse üle",
-      "summary": "Yoko Alender (Reformierakond) selgitas \"Esimeses stuudios\", et kliimaseadus paneb riigis paika suuna ja järgmised riigikogu koosseisud saavad kliima-eesmärke hiljem tõsta.",
+      "title": "Tsahkna ei kandideeri riigikogu valimistel",
+      "summary": "Välisminister Margus Tsahkna (Eesti 200) võtab pärast uue valitsuse moodustamist poliitikast pausi ja suundub erasektorisse.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610226586/alender-ja-metsoja-vaidlesid-esimeses-stuudios-kliimaseaduse-vajalikkuse-ule",
-      "publishedAt": "2026-12-16T19:54:00.000Z",
+      "url": "https://www.err.ee/1610227498/tsahkna-ei-kandideeri-riigikogu-valimistel",
+      "publishedAt": "2026-12-17T12:20:00.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "Maailm / Euroopa",
+      "title": "Stefan Arand asub nädalalõpul võitlema MM-tiitli eest",
+      "summary": "Sel nädalavahetusel, 18.–20. detsembril toimub Araabia Ühendemiraatides Sharjah's veemotospordi kuningliku võistlusklassi F1H2O maailmameistrivõistluste hooaja viimane etapp, kus 24-aastasel Stefan Arandil on võimalus teha Eesti spordiajalugu.",
+      "source": "ERR",
+      "url": "https://sport.err.ee/1610227456/stefan-arand-asub-nadalalopul-voitlema-mm-tiitli-eest",
+      "publishedAt": "2026-12-17T12:08:00.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "Varia",
+      "title": "Kolm sõltumatut laborit kinnitasid vee külmumispunkti lähedal ülijuhtivust",
+      "summary": "Kolm sõltumatut teadusrühma lõid vesinikust, lantaanist ja skandiumist ühendi, mis juhib elektrit takistuseta ligi 270 kelvini ehk umbes null kraadi juures, selgub ajakirjas Nature ilmunud uuringutest. Katsed nõudsid siiski äärmuslikku rõhku.",
+      "source": "ERR Novaator",
+      "url": "https://novaator.err.ee/1610227285/kolm-soltumatut-laborit-kinnitasid-vee-kulmumispunkti-lahedal-ulijuhtivust",
+      "publishedAt": "2026-12-17T09:06:00.000Z",
       "summaryMode": "rss"
     },
     {
@@ -17,24 +35,6 @@
       "source": "ERR",
       "url": "https://www.err.ee/1610226514/usa-suurendab-haaret-kuuba-majanduse-ule",
       "publishedAt": "2026-12-16T17:45:00.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "Maailm / Euroopa",
-      "title": "Ukraina saab EL-iga liitumisel järgmise sammu astuda",
-      "summary": "Euroopa Liidu juhid leppisid kolmapäeval kokku, et Ukraina saab EL-iga liitumise suunas edasi liikuda.",
-      "source": "ERR",
-      "url": "https://www.err.ee/1610227111/ukraina-saab-el-iga-liitumisel-jargmise-sammu-astuda",
-      "publishedAt": "2026-12-17T04:50:00.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "Varia",
-      "title": "Läänemere maade viimane näljahäda kasvatas Eestimaal suremust üle 70 protsendi",
-      "summary": "Värske rahvusvaheline kogumik kõrvutab Eesti 1868.–1869. aasta näljahäda teiste Läänemere maadega. Autorid näitavad, et rekordkülma kevade ja põua järel süvendasid kriisi aeglane riigiabi ning maata talurahva napp ostujõud.",
-      "source": "ERR Novaator",
-      "url": "https://novaator.err.ee/1610225980/laanemere-maade-viimane-naljahada-kasvatas-eestimaal-suremust-ule-70-protsendi",
-      "publishedAt": "2026-12-16T09:23:00.000Z",
       "summaryMode": "rss"
     }
   ],
