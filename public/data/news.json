@@ -1,22 +1,31 @@
 {
-  "updatedAt": "2026-12-16T17:15:05.199Z",
+  "updatedAt": "2026-12-17T00:05:07.573Z",
   "items": [
     {
       "category": "Eesti",
-      "title": "Lasnamäe kaklustest põgenenud nohikust sirgus maailma AI-oraakel",
-      "summary": "Avalikkuse eest hoiduv miljardär Jaan Tallinn tantsib salaja suurlinnade tänavatel ja keeldub Eesti meedia intervjuudest. \"Pealtnägija\" portree avab mehe, kes usub, et tehisaru võib inimkonna lähiaastatel hävitada.",
+      "title": "Alender ja Metsoja vaidlesid \"Esimeses stuudios\" kliimaseaduse vajalikkuse üle",
+      "summary": "Yoko Alender (Reformierakond) selgitas \"Esimeses stuudios\", et kliimaseadus paneb riigis paika suuna ja järgmised riigikogu koosseisud saavad kliima-eesmärke hiljem tõsta.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610226295/lasnamae-kaklustest-pogenenud-nohikust-sirgus-maailma-ai-oraakel",
-      "publishedAt": "2026-12-16T15:41:00.000Z",
+      "url": "https://www.err.ee/1610226586/alender-ja-metsoja-vaidlesid-esimeses-stuudios-kliimaseaduse-vajalikkuse-ule",
+      "publishedAt": "2026-12-16T19:54:00.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "USA turud",
+      "title": "USA suurendab haaret Kuuba majanduse üle",
+      "summary": "Ajaleht The New York Times kirjutab, et USA-st on saanud Kuuba suurim kaubanduspartner ning saareriigi majandus sõltub üha enam Ühendriikidest. Samal ajal kasvab Kuubal USA toel erasektori osakaal, mis võib anda Ühendriikidele võimaluse kutsuda riigis esile ka poliitilisi muutusi.",
+      "source": "ERR",
+      "url": "https://www.err.ee/1610226514/usa-suurendab-haaret-kuuba-majanduse-ule",
+      "publishedAt": "2026-12-16T17:45:00.000Z",
       "summaryMode": "rss"
     },
     {
       "category": "Maailm / Euroopa",
-      "title": "Sirje Helme: Raul Meele kaudu tutvustati Eesti kunsti välismaailmale",
-      "summary": "Meie seast lahkus 85-aastasena Eesti graafik, maalikunstnik, kujur, poeet ja installatsioonikunstnik Raul Meel. Kunstiajaloolase Sirje Helme sõnul oli Meel Eesti kunstiuuenduse juhtiv tegelane.",
+      "title": "Tartule ei jäänud Kreekas sõnaõigust, Pärnu viskas veerandajal viis punkti",
+      "summary": "Korvpalli FIBA Euroopa karikasarjas pidid kolmapäeval kaotusega leppima nii Tartu Ülikool Maks & Moorits kui BC Pärnu.",
       "source": "ERR",
-      "url": "https://kultuur.err.ee/1610226430/sirje-helme-raul-meele-kaudu-tutvustati-eesti-kunsti-valismaailmale",
-      "publishedAt": "2026-12-16T16:58:00.000Z",
+      "url": "https://sport.err.ee/1610226595/tartule-ei-jaanud-kreekas-sonaoigust-parnu-viskas-veerandajal-viis-punkti",
+      "publishedAt": "2026-12-16T20:28:00.000Z",
       "summaryMode": "rss"
     },
     {
@@ -26,15 +35,6 @@
       "source": "ERR Novaator",
       "url": "https://novaator.err.ee/1610225980/laanemere-maade-viimane-naljahada-kasvatas-eestimaal-suremust-ule-70-protsendi",
       "publishedAt": "2026-12-16T09:23:00.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "USA turud",
-      "title": "Toornafta hinna langus on langetanud bensiini ja diislikütuse hinda",
-      "summary": "Toornafta hinna langus ja prognoositav ületootmine on mõjunud positiivselt bensiini ja diislikütuse hinnale, mis on viimase pooleteise kuuga langenud 20 kuni 30 senti liitri kohta.",
-      "source": "ERR",
-      "url": "https://www.err.ee/1610225443/toornafta-hinna-langus-on-langetanud-bensiini-ja-diislikutuse-hinda",
-      "publishedAt": "2026-12-15T16:45:00.000Z",
       "summaryMode": "rss"
     }
   ],
