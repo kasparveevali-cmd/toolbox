@@ -1,13 +1,22 @@
 {
-  "updatedAt": "2026-12-18T23:42:49.077Z",
+  "updatedAt": "2026-12-19T05:13:14.184Z",
   "items": [
     {
       "category": "Eesti",
-      "title": "Sada aastat tagasi alustas Eesti raadio väga lihtsates oludes",
-      "summary": "18. detsembril sada aastat tagasi läks eetrisse esimene regulaarne raadiosaade Eestis. Rahvusringhäälingu ajalugu tundvad eksperdid meenutasid, et raadio alustas väga lihtsates oludes.",
+      "title": "Pakosta sõnul on paljud inimesed võlaorjuses röövellike intresside tõttu",
+      "summary": "Justiits- ja digiminister Liisa Pakosta ütles, et kuigi 100 000 inimesel on Eestis võlgnevuse tõttu konto arestitud, ei ole nad tihti selles ise süüdi ning suuresti on see põhjustatud röövellikust võlgade tagasinõudmisest.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610229133/sada-aastat-tagasi-alustas-eesti-raadio-vaga-lihtsates-oludes",
-      "publishedAt": "2026-12-18T19:29:00.000Z",
+      "url": "https://www.err.ee/1610228863/pakosta-sonul-on-paljud-inimesed-volaorjuses-roovellike-intresside-tottu",
+      "publishedAt": "2026-12-19T04:15:00.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "USA turud",
+      "title": "Meedia: Ukraina ründas Venemaa Ilski naftarafineerimistehast",
+      "summary": "Ukraina väed ründasid reede hilisõhtul Lõuna-Venemaal asuvat Ilski naftarafineerimistehast, teatasid rünnakuid jälgivad kanalid.",
+      "source": "ERR",
+      "url": "https://www.err.ee/1610229478/meedia-ukraina-rundas-venemaa-ilski-naftarafineerimistehast",
+      "publishedAt": "2026-12-19T04:14:00.000Z",
       "summaryMode": "rss"
     },
     {
@@ -26,15 +35,6 @@
       "source": "ERR Novaator",
       "url": "https://novaator.err.ee/1610228836/vask-lulitab-bakterites-toole-mitmekihilise-hadakaitse",
       "publishedAt": "2026-12-18T11:35:00.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "USA turud",
-      "title": "USA suurendab haaret Kuuba majanduse üle",
-      "summary": "Ajaleht The New York Times kirjutab, et USA-st on saanud Kuuba suurim kaubanduspartner ning saareriigi majandus sõltub üha enam Ühendriikidest. Samal ajal kasvab Kuubal USA toel erasektori osakaal, mis võib anda Ühendriikidele võimaluse kutsuda riigis esile ka poliitilisi muutusi.",
-      "source": "ERR",
-      "url": "https://www.err.ee/1610226514/usa-suurendab-haaret-kuuba-majanduse-ule",
-      "publishedAt": "2026-12-16T17:45:00.000Z",
       "summaryMode": "rss"
     }
   ],
