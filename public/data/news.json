@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:13:14.184Z",
+  "updatedAt": "2026-12-19T12:08:39.311Z",
   "items": [
     {
       "category": "Eesti",
@@ -12,29 +12,29 @@
     },
     {
       "category": "USA turud",
-      "title": "Meedia: Ukraina ründas Venemaa Ilski naftarafineerimistehast",
-      "summary": "Ukraina väed ründasid reede hilisõhtul Lõuna-Venemaal asuvat Ilski naftarafineerimistehast, teatasid rünnakuid jälgivad kanalid.",
+      "title": "Ukraina ründas Rostovis kopteritehast",
+      "summary": "Jälgimiskanalite teatel ründasid Ukraina väed ööl vastu laupäeva droonidega Rostovis Doni ääres asuvat kopteritehast. Ukraina väed ründasid reede hilisõhtul ka Lõuna-Venemaal asuvat Ilski naftarafineerimistehast.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610229478/meedia-ukraina-rundas-venemaa-ilski-naftarafineerimistehast",
+      "url": "https://www.err.ee/1610229478/ukraina-rundas-rostovis-kopteritehast",
       "publishedAt": "2026-12-19T04:14:00.000Z",
       "summaryMode": "rss"
     },
     {
       "category": "Maailm / Euroopa",
-      "title": "Werder kaotas Bayernile, aga Hein tegi ka mitu head tõrjet",
-      "summary": "Eesti jalgpallur Karl Jakob Heina klubi Bremeni Werder kaotas Saksamaa jalgpalli kõrgliiga 14. voorus võõrsil suurklubile Müncheni Bayernile 0:2.",
+      "title": "Ukraina suursaadik Suurbritannias Zalužnõi esitas tagasiastumisavalduse",
+      "summary": "Ukraina relvajõudude endine ülemjuhataja Valeri Zalužnõi esitas reedel avalduse Suurbritannia suursaadiku ametist tagasi astumiseks, kinnitas tema pressiesindaja.",
       "source": "ERR",
-      "url": "https://sport.err.ee/1610229181/werder-kaotas-bayernile-aga-hein-tegi-ka-mitu-head-torjet",
-      "publishedAt": "2026-12-18T21:46:00.000Z",
+      "url": "https://www.err.ee/1610229595/ukraina-suursaadik-suurbritannias-zaluznoi-esitas-tagasiastumisavalduse",
+      "publishedAt": "2026-12-19T10:00:00.000Z",
       "summaryMode": "rss"
     },
     {
       "category": "Varia",
-      "title": "Vask lülitab bakterites tööle mitmekihilise hädakaitse",
-      "summary": "Teaduses ei ole tänaseni täpselt selge, kuidas vask tapab baktereid. Tartu Ülikooli teadlaste uuringust järeldub, et punakarva metall häirib korraga mitmeid bakteri jaoks olulisi protsesse ega toimi pelgalt ühe mehhanismi kaudu.",
+      "title": "Erik Abner: teadlaste järelkasvu ei taga üksnes doktorantide koolitamine",
+      "summary": "Lõppev aasta tõi Eesti teadusmaastikust vastakaid uudiseid. Kuigi doktoriõpe on muutumas populaarsemaks, valmistab ülikoolidele tõsist muret teadlaste ja õppejõudude järelkasv.",
       "source": "ERR Novaator",
-      "url": "https://novaator.err.ee/1610228836/vask-lulitab-bakterites-toole-mitmekihilise-hadakaitse",
-      "publishedAt": "2026-12-18T11:35:00.000Z",
+      "url": "https://novaator.err.ee/1610228659/erik-abner-teadlaste-jarelkasvu-ei-taga-uksnes-doktorantide-koolitamine",
+      "publishedAt": "2026-12-19T05:32:00.000Z",
       "summaryMode": "rss"
     }
   ],
