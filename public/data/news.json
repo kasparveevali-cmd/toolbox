@@ -1,31 +1,22 @@
 {
-  "updatedAt": "2026-12-20T14:33:07.616Z",
+  "updatedAt": "2026-12-20T20:05:30.396Z",
   "items": [
     {
       "category": "Eesti",
-      "title": "Noored kolivad linnadesse, lastega pered aga üha enam maale",
-      "summary": "Noored kolivad Eesti linnadesse õppima ja tööd otsima, lastega pered aga eelistavad üha sagedamini väikelinnu ja maapiirkondi. Statistikaameti andmetel kaotavad suuremad linnad elanikkonda just Eesti-sisese rände tõttu, samal ajal kui uusi elanikke võidavad eelkõige linnade ümbruses asuvad vallad.",
+      "title": "Kahe eri põlvkonna piloodid: mida peaks Eesti kerghävitajatelt ootama?",
+      "summary": "Riigikaitse arengukava näeb ette kuue kerghävitaja soetamist, mis oleks mõeldud eeskätt droonide tõrjumiseks. Seni on Eesti otsustajad lahingulennukite hankimist liiga kulukaks pidanud ja kasutanud vaid kahte treeninghävitajat. Mida arvavad kaks eri põlvkonna pilooti kerghävitajatest?",
       "source": "ERR",
-      "url": "https://www.err.ee/1610230072/noored-kolivad-linnadesse-lastega-pered-aga-uha-enam-maale",
-      "publishedAt": "2026-12-20T09:31:00.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "USA turud",
-      "title": "Sõja 1760. päev: Ukraina ründas Rostovis kopteritehast",
-      "summary": "Jälgimiskanalite teatel ründasid Ukraina väed ööl vastu laupäeva droonidega Rostovis Doni ääres asuvat kopteritehast. Ukraina väed ründasid reede hilisõhtul ka Lõuna-Venemaal asuvat Ilski naftarafineerimistehast.",
-      "source": "ERR",
-      "url": "https://www.err.ee/1610229478/soja-1760-paev-ukraina-rundas-rostovis-kopteritehast",
-      "publishedAt": "2026-12-19T04:14:00.000Z",
+      "url": "https://www.err.ee/1610230261/kahe-eri-polvkonna-piloodid-mida-peaks-eesti-kerghavitajatelt-ootama",
+      "publishedAt": "2026-12-20T19:52:00.000Z",
       "summaryMode": "rss"
     },
     {
       "category": "Maailm / Euroopa",
-      "title": "\"Ukraina stuudios\" kell 20 Janno Märk ja Rainer Saks",
-      "summary": "Sel pühapäeval on \"Ukraina stuudios\" külalisteks kolonel Janno Märk ja julgeolekuekspert Rainer Saks.",
+      "title": "Kolonel Märk lõppevast sõja-aastast: Ukraina on suutnud rinde stabiliseerida",
+      "summary": "Kaitseväe diviisi staabiülem kolonel Janno Märk ütles ETV saates \"Ukraina stuudio\", et lõppeval sõja-aastal on Ukraina suutnud rinde stabiliseerida. Samal ajal on Venemaa suutnud tema sõnul hõivata oluliselt vähem territooriumi kui ta suutis aastal 2025.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610230159/ukraina-stuudios-kell-20-janno-mark-ja-rainer-saks",
-      "publishedAt": "2026-12-20T14:26:00.000Z",
+      "url": "https://www.err.ee/1610230246/kolonel-mark-loppevast-soja-aastast-ukraina-on-suutnud-rinde-stabiliseerida",
+      "publishedAt": "2026-12-20T18:48:00.000Z",
       "summaryMode": "rss"
     },
     {
@@ -35,6 +26,15 @@
       "source": "ERR Novaator",
       "url": "https://novaator.err.ee/1610228659/erik-abner-teadlaste-jarelkasvu-ei-taga-uksnes-doktorantide-koolitamine",
       "publishedAt": "2026-12-19T05:32:00.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "USA turud",
+      "title": "Sõja 1760. päev: Ukraina ründas Rostovis kopteritehast",
+      "summary": "Jälgimiskanalite teatel ründasid Ukraina väed ööl vastu laupäeva droonidega Rostovis Doni ääres asuvat kopteritehast. Ukraina väed ründasid reede hilisõhtul ka Lõuna-Venemaal asuvat Ilski naftarafineerimistehast.",
+      "source": "ERR",
+      "url": "https://www.err.ee/1610229478/soja-1760-paev-ukraina-rundas-rostovis-kopteritehast",
+      "publishedAt": "2026-12-19T04:14:00.000Z",
       "summaryMode": "rss"
     }
   ],
