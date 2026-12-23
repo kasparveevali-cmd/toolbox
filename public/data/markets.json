@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T11:29:07.769Z",
+  "updatedAt": "2026-12-23T18:59:35.049Z",
   "indices": [
     {
       "id": "sp500",
@@ -8,7 +8,7 @@
       "close": 7349.16015625,
       "changePct": 0.6550871911447986,
       "sessionDate": "2026-12-21",
-      "fetchedAt": "2026-12-23T11:29:07.739Z"
+      "fetchedAt": "2026-12-23T18:59:35.036Z"
     },
     {
       "id": "nasdaq100",
@@ -17,7 +17,7 @@
       "close": 27897.919921875,
       "changePct": 0.2557256283137521,
       "sessionDate": "2026-12-21",
-      "fetchedAt": "2026-12-23T11:29:07.765Z"
+      "fetchedAt": "2026-12-23T18:59:34.984Z"
     },
     {
       "id": "dow",
@@ -26,34 +26,34 @@
       "close": 49799.828125,
       "changePct": 0.4542630448648888,
       "sessionDate": "2026-12-21",
-      "fetchedAt": "2026-12-23T11:29:07.766Z"
+      "fetchedAt": "2026-12-23T18:59:35.038Z"
     },
     {
       "id": "eurostoxx50",
       "name": "Euro Stoxx 50",
       "symbol": "^STOXX50E",
-      "close": 6160.259765625,
-      "changePct": 0.6481388703983848,
-      "sessionDate": "2026-12-21",
-      "fetchedAt": "2026-12-23T11:29:07.768Z"
+      "close": 6241.5,
+      "changePct": 1.3187793610316634,
+      "sessionDate": "2026-12-23",
+      "fetchedAt": "2026-12-23T18:59:35.047Z"
     },
     {
       "id": "dax",
       "name": "DAX",
       "symbol": "^GDAXI",
-      "close": 25786.970703125,
-      "changePct": 1.2648393900944521,
-      "sessionDate": "2026-12-21",
-      "fetchedAt": "2026-12-23T11:29:07.761Z"
+      "close": 26305.619140625,
+      "changePct": 2.0112809816670296,
+      "sessionDate": "2026-12-23",
+      "fetchedAt": "2026-12-23T18:59:35.032Z"
     },
     {
       "id": "nikkei225",
       "name": "Nikkei 225",
       "symbol": "^N225",
-      "close": 60196.62890625,
-      "changePct": -2.021741287993639,
-      "sessionDate": "2026-12-23",
-      "fetchedAt": "2026-12-23T11:29:07.762Z"
+      "close": 61438.76171875,
+      "changePct": 1.581304515353854,
+      "sessionDate": "2026-12-21",
+      "fetchedAt": "2026-12-23T18:59:35.044Z"
     },
     {
       "id": "omxtallinn",
@@ -62,7 +62,7 @@
       "close": 2242.89990234375,
       "changePct": 0.13080227319768323,
       "sessionDate": "2026-12-21",
-      "fetchedAt": "2026-12-23T11:29:07.767Z"
+      "fetchedAt": "2026-12-23T18:59:35.041Z"
     }
   ]
 }
