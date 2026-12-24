@@ -1,68 +1,68 @@
 {
-  "updatedAt": "2026-12-23T18:59:35.049Z",
+  "updatedAt": "2026-12-24T08:52:25.464Z",
   "indices": [
     {
       "id": "sp500",
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "close": 7349.16015625,
-      "changePct": 0.6550871911447986,
-      "sessionDate": "2026-12-21",
-      "fetchedAt": "2026-12-23T18:59:35.036Z"
+      "close": 7378.43994140625,
+      "changePct": 0.8249459029170181,
+      "sessionDate": "2026-12-23",
+      "fetchedAt": "2026-12-24T08:52:25.453Z"
     },
     {
       "id": "nasdaq100",
       "name": "Nasdaq-100",
       "symbol": "^NDX",
-      "close": 27897.919921875,
-      "changePct": 0.2557256283137521,
-      "sessionDate": "2026-12-21",
-      "fetchedAt": "2026-12-23T18:59:34.984Z"
+      "close": 27865.0390625,
+      "changePct": 1.2233947940855305,
+      "sessionDate": "2026-12-23",
+      "fetchedAt": "2026-12-24T08:52:25.458Z"
     },
     {
       "id": "dow",
       "name": "Dow Jones",
       "symbol": "^DJI",
-      "close": 49799.828125,
-      "changePct": 0.4542630448648888,
-      "sessionDate": "2026-12-21",
-      "fetchedAt": "2026-12-23T18:59:35.038Z"
+      "close": 50106.4609375,
+      "changePct": 0.6533194653638885,
+      "sessionDate": "2026-12-23",
+      "fetchedAt": "2026-12-24T08:52:25.183Z"
     },
     {
       "id": "eurostoxx50",
       "name": "Euro Stoxx 50",
       "symbol": "^STOXX50E",
       "close": 6241.5,
-      "changePct": 1.3187793610316634,
+      "changePct": 1.109183289677218,
       "sessionDate": "2026-12-23",
-      "fetchedAt": "2026-12-23T18:59:35.047Z"
+      "fetchedAt": "2026-12-24T08:52:25.456Z"
     },
     {
       "id": "dax",
       "name": "DAX",
       "symbol": "^GDAXI",
       "close": 26305.619140625,
-      "changePct": 2.0112809816670296,
+      "changePct": 1.4097549898187234,
       "sessionDate": "2026-12-23",
-      "fetchedAt": "2026-12-23T18:59:35.032Z"
+      "fetchedAt": "2026-12-24T08:52:25.462Z"
     },
     {
       "id": "nikkei225",
       "name": "Nikkei 225",
       "symbol": "^N225",
-      "close": 61438.76171875,
-      "changePct": 1.581304515353854,
-      "sessionDate": "2026-12-21",
-      "fetchedAt": "2026-12-23T18:59:35.044Z"
+      "close": 60615.390625,
+      "changePct": 0.6956564285388378,
+      "sessionDate": "2026-12-24",
+      "fetchedAt": "2026-12-24T08:52:25.459Z"
     },
     {
       "id": "omxtallinn",
       "name": "OMX Tallinn",
       "symbol": "^OMXTGI",
-      "close": 2242.89990234375,
-      "changePct": 0.13080227319768323,
-      "sessionDate": "2026-12-21",
-      "fetchedAt": "2026-12-23T18:59:35.041Z"
+      "close": 2241.81005859375,
+      "changePct": -0.2158694998510735,
+      "sessionDate": "2026-12-23",
+      "fetchedAt": "2026-12-24T08:52:25.454Z"
     }
   ]
 }
