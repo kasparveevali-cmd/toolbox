@@ -1,41 +1,41 @@
 {
-  "updatedAt": "2026-12-24T17:15:56.923Z",
+  "updatedAt": "2026-12-25T05:59:58.609Z",
   "indices": [
     {
       "id": "sp500",
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "close": 7378.43994140625,
-      "changePct": 0.8249459029170181,
-      "sessionDate": "2026-12-23",
-      "fetchedAt": "2026-12-24T17:15:56.921Z"
+      "close": 7430.93017578125,
+      "changePct": 0.7114001711992834,
+      "sessionDate": "2026-12-24",
+      "fetchedAt": "2026-12-25T05:59:58.557Z"
     },
     {
       "id": "nasdaq100",
       "name": "Nasdaq-100",
       "symbol": "^NDX",
-      "close": 27865.0390625,
-      "changePct": 1.2233947940855305,
-      "sessionDate": "2026-12-23",
-      "fetchedAt": "2026-12-24T17:15:56.784Z"
+      "close": 28003.509765625,
+      "changePct": 0.4969334613686316,
+      "sessionDate": "2026-12-24",
+      "fetchedAt": "2026-12-25T05:59:58.606Z"
     },
     {
       "id": "dow",
       "name": "Dow Jones",
       "symbol": "^DJI",
-      "close": 50106.4609375,
-      "changePct": 0.6533194653638885,
-      "sessionDate": "2026-12-23",
-      "fetchedAt": "2026-12-24T17:15:56.817Z"
+      "close": 50539.1484375,
+      "changePct": 0.8635363422288211,
+      "sessionDate": "2026-12-24",
+      "fetchedAt": "2026-12-25T05:59:58.597Z"
     },
     {
       "id": "eurostoxx50",
       "name": "Euro Stoxx 50",
       "symbol": "^STOXX50E",
-      "close": 6241.5,
-      "changePct": 1.109183289677218,
-      "sessionDate": "2026-12-23",
-      "fetchedAt": "2026-12-24T17:15:56.831Z"
+      "close": 6257.18994140625,
+      "changePct": 0.25138094057919336,
+      "sessionDate": "2026-12-24",
+      "fetchedAt": "2026-12-25T05:59:58.599Z"
     },
     {
       "id": "dax",
@@ -44,16 +44,16 @@
       "close": 26305.619140625,
       "changePct": 1.4097549898187234,
       "sessionDate": "2026-12-23",
-      "fetchedAt": "2026-12-24T17:15:56.826Z"
+      "fetchedAt": "2026-12-25T05:59:58.602Z"
     },
     {
       "id": "nikkei225",
       "name": "Nikkei 225",
       "symbol": "^N225",
-      "close": 60196.62890625,
-      "changePct": -1.3390008708355383,
-      "sessionDate": "2026-12-23",
-      "fetchedAt": "2026-12-24T17:15:56.824Z"
+      "close": 60615.390625,
+      "changePct": 0.6956564285388378,
+      "sessionDate": "2026-12-24",
+      "fetchedAt": "2026-12-25T05:59:58.594Z"
     },
     {
       "id": "omxtallinn",
@@ -62,7 +62,7 @@
       "close": 2241.81005859375,
       "changePct": -0.2158694998510735,
       "sessionDate": "2026-12-23",
-      "fetchedAt": "2026-12-24T17:15:56.828Z"
+      "fetchedAt": "2026-12-25T05:59:58.604Z"
     }
   ]
 }
