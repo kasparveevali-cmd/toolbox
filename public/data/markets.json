@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T06:34:17.561Z",
+  "updatedAt": "2026-12-28T19:01:36.943Z",
   "indices": [
     {
       "id": "sp500",
@@ -8,7 +8,7 @@
       "close": 7430.93017578125,
       "changePct": 0.7114001711992834,
       "sessionDate": "2026-12-24",
-      "fetchedAt": "2026-12-28T06:34:17.556Z"
+      "fetchedAt": "2026-12-28T19:01:36.941Z"
     },
     {
       "id": "nasdaq100",
@@ -17,7 +17,7 @@
       "close": 28003.509765625,
       "changePct": 0.4969334613686316,
       "sessionDate": "2026-12-24",
-      "fetchedAt": "2026-12-28T06:34:17.414Z"
+      "fetchedAt": "2026-12-28T19:01:36.935Z"
     },
     {
       "id": "dow",
@@ -26,25 +26,25 @@
       "close": 50539.1484375,
       "changePct": 0.8635363422288211,
       "sessionDate": "2026-12-24",
-      "fetchedAt": "2026-12-28T06:34:17.558Z"
+      "fetchedAt": "2026-12-28T19:01:36.938Z"
     },
     {
       "id": "eurostoxx50",
       "name": "Euro Stoxx 50",
       "symbol": "^STOXX50E",
-      "close": 6257.18994140625,
-      "changePct": 0.25138094057919336,
-      "sessionDate": "2026-12-24",
-      "fetchedAt": "2026-12-28T06:34:17.553Z"
+      "close": 6290.64013671875,
+      "changePct": 0.7873129330890016,
+      "sessionDate": "2026-12-28",
+      "fetchedAt": "2026-12-28T19:01:36.937Z"
     },
     {
       "id": "dax",
       "name": "DAX",
       "symbol": "^GDAXI",
-      "close": 26305.619140625,
-      "changePct": 1.4097549898187234,
-      "sessionDate": "2026-12-23",
-      "fetchedAt": "2026-12-28T06:34:17.555Z"
+      "close": 26454.580078125,
+      "changePct": 0.5662704105297234,
+      "sessionDate": "2026-12-28",
+      "fetchedAt": "2026-12-28T19:01:36.939Z"
     },
     {
       "id": "nikkei225",
@@ -53,7 +53,7 @@
       "close": 60245.0390625,
       "changePct": -0.610986019691262,
       "sessionDate": "2026-12-25",
-      "fetchedAt": "2026-12-28T06:34:17.559Z"
+      "fetchedAt": "2026-12-28T19:01:36.574Z"
     },
     {
       "id": "omxtallinn",
@@ -62,7 +62,7 @@
       "close": 2241.81005859375,
       "changePct": -0.2158694998510735,
       "sessionDate": "2026-12-23",
-      "fetchedAt": "2026-12-28T06:34:17.557Z"
+      "fetchedAt": "2026-12-28T19:01:36.942Z"
     }
   ]
 }

@@ -1,40 +1,40 @@
 {
-  "updatedAt": "2026-12-28T06:34:17.178Z",
+  "updatedAt": "2026-12-28T19:01:36.327Z",
   "items": [
     {
       "category": "Eesti",
-      "title": "Jõulupühad olid politseile ja päästjatele mullusest rahulikumad",
-      "summary": "Jõulupühade ajal hukkus Eestis kaks inimest – üks autoõnnetuses, teine majapõlengus. Eelmise aastaga võrreldes möödusid pühad päästjate ja politsei jaoks tavapäraselt. Häirekeskusse helistasid abiotsijad isegi vähem kui mullu.",
+      "title": "Ülle Madise: Eestis ja maailmas on saanud moeks hakata õige hõlma",
+      "summary": "Eesti ja maailma suurim mure on usalduskriis ehk mood hakata õige hõlma: lõhkuda usaldusväärsete institutsioonide usaldust, et oma valijaid köita ja teiste mahategemise ja usalduse hävitamise teel punkte noppida, ütles president Ülle Madise ERR-ile antud aastalõpuintervjuus.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610234476/joulupuhad-olid-politseile-ja-paastjatele-mullusest-rahulikumad",
-      "publishedAt": "2026-12-27T16:32:00.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "Maailm / Euroopa",
-      "title": "Herem: Venemaa jätkab piiride nihutamist segaduse külvamiseks",
-      "summary": "Kaitseminister Martin Herem peab Venemaa tegevust NATO riikide närvidel mängides ja piiride järjest edasi nihutamisel ootuspäraseks ning vahet ei ole, kas jõuluaegne raketiintsident Soomes juhtus kogemata või oli sihilik.",
-      "source": "ERR",
-      "url": "https://www.err.ee/1610234698/herem-venemaa-jatkab-piiride-nihutamist-segaduse-kulvamiseks",
-      "publishedAt": "2026-12-28T06:28:00.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "Varia",
-      "title": "Linnar Viik: Eesti (tehis)intellekti külluse ajastul. Osa III",
-      "summary": "Kui intellekt muutub kõigile kättesaadavaks, peame ümber mõtestama mitte ainult majanduse, vaid ka õppimise, teaduse, loovuse ja riigivalitsemise. Eesti suurim väljakutse ei pruugi olla tehnoloogiline mahajäämus.",
-      "source": "ERR Novaator",
-      "url": "https://novaator.err.ee/1610232847/linnar-viik-eesti-tehis-intellekti-kulluse-ajastul-osa-iii",
-      "publishedAt": "2026-12-27T05:53:00.000Z",
+      "url": "https://www.err.ee/1610234866/ulle-madise-eestis-ja-maailmas-on-saanud-moeks-hakata-oige-holma",
+      "publishedAt": "2026-12-28T18:19:00.000Z",
       "summaryMode": "rss"
     },
     {
       "category": "USA turud",
-      "title": "Sõja 1760. päev: Ukraina ründas Rostovis kopteritehast",
-      "summary": "Jälgimiskanalite teatel ründasid Ukraina väed ööl vastu laupäeva droonidega Rostovis Doni ääres asuvat kopteritehast. Ukraina väed ründasid reede hilisõhtul ka Lõuna-Venemaal asuvat Ilski naftarafineerimistehast.",
+      "title": "Singapur esitas Nvidia skandaali keskmes olevale Megaspeedile süüdistuse",
+      "summary": "Singapuri prokuratuur esitas esmaspäeval Nvidia kiibiskandaali keskmes olevale firmale Megaspeed kriminaalsüüdistuse.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610229478/soja-1760-paev-ukraina-rundas-rostovis-kopteritehast",
-      "publishedAt": "2026-12-19T04:14:00.000Z",
+      "url": "https://www.err.ee/1610234821/singapur-esitas-nvidia-skandaali-keskmes-olevale-megaspeedile-suudistuse",
+      "publishedAt": "2026-12-28T09:32:00.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "Maailm / Euroopa",
+      "title": "Aigro pääses Nelja hüppemäe turneel lõppvõistlusele",
+      "summary": "Saksamaal Oberstdorfis alanud Nelja hüppemäe turneel pääses Eesti suusahüppajatest kvalifikatsioonist edasi Artti Aigro.",
+      "source": "ERR",
+      "url": "https://sport.err.ee/1610235187/aigro-paases-nelja-huppemae-turneel-loppvoistlusele",
+      "publishedAt": "2026-12-28T18:08:00.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "Varia",
+      "title": "Sotsioloog: teavituskampaania mõju on raske hinnata, ent ära neid ei jätaks",
+      "summary": "Kui uurida, mis üldse on tasuv sotsiaalkampaania, siis tunnistab ka sotsioloog Triin Vihalemm, et jääb täpse vastuse võlgu. Samas leiab ta, et päris ära jätta neid ei tohiks.",
+      "source": "ERR Novaator",
+      "url": "https://novaator.err.ee/1610231659/sotsioloog-teavituskampaania-moju-on-raske-hinnata-ent-ara-neid-ei-jataks",
+      "publishedAt": "2026-12-28T08:52:00.000Z",
       "summaryMode": "rss"
     }
   ],
