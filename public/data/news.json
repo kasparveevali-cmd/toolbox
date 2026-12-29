@@ -1,31 +1,22 @@
 {
-  "updatedAt": "2026-12-28T19:01:36.327Z",
+  "updatedAt": "2026-12-29T02:58:07.247Z",
   "items": [
     {
       "category": "Eesti",
-      "title": "Ülle Madise: Eestis ja maailmas on saanud moeks hakata õige hõlma",
-      "summary": "Eesti ja maailma suurim mure on usalduskriis ehk mood hakata õige hõlma: lõhkuda usaldusväärsete institutsioonide usaldust, et oma valijaid köita ja teiste mahategemise ja usalduse hävitamise teel punkte noppida, ütles president Ülle Madise ERR-ile antud aastalõpuintervjuus.",
+      "title": "Rahvusraamatukogu kaardikogusse lisandusid haruldased merekaardid",
+      "summary": "Rahvusraamatukogu kaardikogu sai tänavu täiendust haruldaste merekaartidega, mis annavad hea ülevaate, kuidas meresõitjad nägid Eesti rannikut 16. sajandil. Toonastel kaartidel näiteks asusid Muhu ja Haapsalu ühel saarel.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610234866/ulle-madise-eestis-ja-maailmas-on-saanud-moeks-hakata-oige-holma",
-      "publishedAt": "2026-12-28T18:19:00.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "USA turud",
-      "title": "Singapur esitas Nvidia skandaali keskmes olevale Megaspeedile süüdistuse",
-      "summary": "Singapuri prokuratuur esitas esmaspäeval Nvidia kiibiskandaali keskmes olevale firmale Megaspeed kriminaalsüüdistuse.",
-      "source": "ERR",
-      "url": "https://www.err.ee/1610234821/singapur-esitas-nvidia-skandaali-keskmes-olevale-megaspeedile-suudistuse",
-      "publishedAt": "2026-12-28T09:32:00.000Z",
+      "url": "https://www.err.ee/1610235208/rahvusraamatukogu-kaardikogusse-lisandusid-haruldased-merekaardid",
+      "publishedAt": "2026-12-28T19:24:00.000Z",
       "summaryMode": "rss"
     },
     {
       "category": "Maailm / Euroopa",
-      "title": "Aigro pääses Nelja hüppemäe turneel lõppvõistlusele",
-      "summary": "Saksamaal Oberstdorfis alanud Nelja hüppemäe turneel pääses Eesti suusahüppajatest kvalifikatsioonist edasi Artti Aigro.",
+      "title": "Alcaraz jäi Musettile üllatuslikult alla",
+      "summary": "Meeste tennise maailma kolmas reket Carlos Alcaraz sai Saudi Araabias toimuval näidisturniiril Six Kings Slam ootamatu kaotuse.",
       "source": "ERR",
-      "url": "https://sport.err.ee/1610235187/aigro-paases-nelja-huppemae-turneel-loppvoistlusele",
-      "publishedAt": "2026-12-28T18:08:00.000Z",
+      "url": "https://sport.err.ee/1610235241/alcaraz-jai-musettile-ullatuslikult-alla",
+      "publishedAt": "2026-12-28T21:42:00.000Z",
       "summaryMode": "rss"
     },
     {
@@ -35,6 +26,15 @@
       "source": "ERR Novaator",
       "url": "https://novaator.err.ee/1610231659/sotsioloog-teavituskampaania-moju-on-raske-hinnata-ent-ara-neid-ei-jataks",
       "publishedAt": "2026-12-28T08:52:00.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "USA turud",
+      "title": "Singapur esitas Nvidia skandaali keskmes olevale Megaspeedile süüdistuse",
+      "summary": "Singapuri prokuratuur esitas esmaspäeval Nvidia kiibiskandaali keskmes olevale firmale Megaspeed kriminaalsüüdistuse.",
+      "source": "ERR",
+      "url": "https://www.err.ee/1610234821/singapur-esitas-nvidia-skandaali-keskmes-olevale-megaspeedile-suudistuse",
+      "publishedAt": "2026-12-28T09:32:00.000Z",
       "summaryMode": "rss"
     }
   ],
