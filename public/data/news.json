@@ -1,40 +1,40 @@
 {
-  "updatedAt": "2026-12-29T12:33:45.604Z",
+  "updatedAt": "2026-12-29T21:12:38.568Z",
   "items": [
     {
       "category": "Eesti",
-      "title": "Valitsus kiitis erahaiglate kriitikat pälvinud piirhinnamuudatused heaks",
-      "summary": "Valitsus kiitis selle aasta viimasel istungil heaks tervisekassa rahastatavate tervishoiuteenuste loetelu uuendused, millega muu hulgas vähendatakse radioloogiateenuste ja kataraktioperatsioonide piirhindu.",
+      "title": "Vabaerakond läheb valimistel välja kõigis maakondades",
+      "summary": "Teisipäeval kogunenud Eesti Rahvusliberaalid – Vabaerakonna esinduskogu kinnitas erakonna 2027. aasta riigikogu valimiste kampaanialoosungi \"Kodanik enne riiki. Punane kaart kartellile!\". Ühtlasi võttis esinduskogu vastu valimiste põhisõnumid ning valis uue kolmeliikmelise esinduskogu juhatuse.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610235550/valitsus-kiitis-erahaiglate-kriitikat-palvinud-piirhinnamuudatused-heaks",
-      "publishedAt": "2026-12-29T08:03:00.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "Maailm / Euroopa",
-      "title": "Argo Ideon: tõstke käsi, kes ootab oma taskusse haldushoonete pilte",
-      "summary": "Nagu Euroopa kokkulepetes mõnikord juhtub, on ka euroraha kujunduse töövoo tulemus eeldatavasti vähim tüli ja vastuolusid tõotav variant, kirjutab Argo Ideon.",
-      "source": "ERR",
-      "url": "https://www.err.ee/1610236189/argo-ideon-tostke-kasi-kes-ootab-oma-taskusse-haldushoonete-pilte",
-      "publishedAt": "2026-12-29T12:17:00.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "Varia",
-      "title": "ISW: Putin tegi Soomele varjatud tuumaähvarduse",
-      "summary": "Venemaa president Vladimir Putin korraldas esmaspäeval kohtumise mõjukate Vene riigimeedia ajakirjanikega, et teha vaevu varjatud tuumaähvardus Soomele, kirjutab Sõjauuringute Instituut (ISW).",
-      "source": "ERR",
-      "url": "https://www.err.ee/1610236228/isw-putin-tegi-soomele-varjatud-tuumaahvarduse",
-      "publishedAt": "2026-12-29T10:51:00.000Z",
+      "url": "https://www.err.ee/1610236540/vabaerakond-laheb-valimistel-valja-koigis-maakondades",
+      "publishedAt": "2026-12-29T19:41:00.000Z",
       "summaryMode": "rss"
     },
     {
       "category": "USA turud",
-      "title": "Singapur esitas Nvidia skandaali keskmes olevale Megaspeedile süüdistuse",
-      "summary": "Singapuri prokuratuur esitas esmaspäeval Nvidia kiibiskandaali keskmes olevale firmale Megaspeed kriminaalsüüdistuse.",
+      "title": "Venemaa müüb naftat üha suurema allahindlusega",
+      "summary": "Ukraina väljaanne Dialog.ua kirjutab, et Lähis-Ida naftatarnete taastumise tõttu kaotab Venemaa tooraine maailmaturul oma positsioone ning sealsed energiafirmad peavad müügimahtude säilitamiseks hindu langetama.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610234821/singapur-esitas-nvidia-skandaali-keskmes-olevale-megaspeedile-suudistuse",
-      "publishedAt": "2026-12-28T09:32:00.000Z",
+      "url": "https://www.err.ee/1610236423/venemaa-muub-naftat-uha-suurema-allahindlusega",
+      "publishedAt": "2026-12-29T15:11:00.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "Maailm / Euroopa",
+      "title": "Juhtiv Eesti ralliametnik uue hooaja eel: eestlastel on põhjust uhke olla",
+      "summary": "Uue autoralli maailmameistrivõistluste sarja hooaja alguseni on jäänud vähem kui kuu. Uudiseid ja uuendusi oodati kaua, kuid nüüd on regulatsioonid paigas ja ka konkurentsi tippkategoorias rohkem.",
+      "source": "ERR",
+      "url": "https://sport.err.ee/1610236558/juhtiv-eesti-ralliametnik-uue-hooaja-eel-eestlastel-on-pohjust-uhke-olla",
+      "publishedAt": "2026-12-29T20:36:00.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "Varia",
+      "title": "Merilyn Säde: teavituskampaania üksi ei too alati suuri muutusi",
+      "summary": "Kommunikatsioon aitab selgitada, miks muutust vaja on, tuua osapooled ühise eesmärgi nimel kokku ja muutuste elluviimisel neist ka inimestele teada anda, kirjutab teavituskampaaniatest Merilyn Säde.",
+      "source": "ERR Novaator",
+      "url": "https://novaator.err.ee/1610236177/merilyn-sade-teavituskampaania-uksi-ei-too-alati-suuri-muutusi",
+      "publishedAt": "2026-12-29T13:03:00.000Z",
       "summaryMode": "rss"
     }
   ],
