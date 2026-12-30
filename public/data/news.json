@@ -1,13 +1,31 @@
 {
-  "updatedAt": "2026-12-30T02:41:46.272Z",
+  "updatedAt": "2026-12-30T11:53:23.306Z",
   "items": [
     {
       "category": "Eesti",
-      "title": "Vabaerakonna valimisloosung on \"Kodanik enne riiki. Punane kaart kartellile!\"",
-      "summary": "Teisipäeval kogunenud Eesti Rahvusliberaalid – Vabaerakonna esinduskogu kinnitas erakonna 2027. aasta riigikogu valimiste kampaanialoosungi \"Kodanik enne riiki. Punane kaart kartellile!\". Ühtlasi võttis esinduskogu vastu valimiste põhisõnumid ning valis uue kolmeliikmelise esinduskogu juhatuse.",
+      "title": "Tallinnas läheb Rahumäe tee aasta alguses remonti",
+      "summary": "Tallinnas algavad juba jaanuaris teetööd Rahumäe teel ning rekonstrueerimine kestab sügiseni. Uueks ehitatakse ka üks Tuisu tänava lõik.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610236540/vabaerakonna-valimisloosung-on-kodanik-enne-riiki-punane-kaart-kartellile",
-      "publishedAt": "2026-12-29T19:41:00.000Z",
+      "url": "https://www.err.ee/1610236816/tallinnas-laheb-rahumae-tee-aasta-alguses-remonti",
+      "publishedAt": "2026-12-30T09:07:00.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "Maailm / Euroopa",
+      "title": "Sulgpalli võistkondlik EM Eestis teeb ajalugu",
+      "summary": "Jaanuari esimesel nädalal Tallinnas algavad sulgpalli võistkondlikud Euroopa meistrivõistlused on erilised mitmel viisi.",
+      "source": "ERR",
+      "url": "https://sport.err.ee/1610236966/sulgpalli-voistkondlik-em-eestis-teeb-ajalugu",
+      "publishedAt": "2026-12-30T11:14:00.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "Varia",
+      "title": "Geneetik: mõnikord algab suur muutus ühest katsest küüliku maksaga",
+      "summary": "Geneetikat õppima asudes kujutas Natalia Pervjakova ette teadlast, kes töötab omaette, laboriukse taga ja muudab seal maailma. Aastatega viis tema tee aga teaduse ja ettevõtluse piirile, kus ta hakkas aitama teadlastel oma ideid praktilisteks toodeteks arendada.",
+      "source": "ERR",
+      "url": "https://novaator.err.ee/1610236939/geneetik-monikord-algab-suur-muutus-uhest-katsest-kuuliku-maksaga",
+      "publishedAt": "2026-12-30T10:47:00.000Z",
       "summaryMode": "rss"
     },
     {
@@ -17,24 +35,6 @@
       "source": "ERR",
       "url": "https://www.err.ee/1610236423/venemaa-muub-naftat-uha-suurema-allahindlusega",
       "publishedAt": "2026-12-29T15:11:00.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "Maailm / Euroopa",
-      "title": "Juhtiv Eesti ralliametnik uue hooaja eel: eestlastel on põhjust uhke olla",
-      "summary": "Uue autoralli maailmameistrivõistluste sarja hooaja alguseni on jäänud vähem kui kuu. Uudiseid ja uuendusi oodati kaua, kuid nüüd on regulatsioonid paigas ja ka konkurentsi tippkategoorias rohkem.",
-      "source": "ERR",
-      "url": "https://sport.err.ee/1610236558/juhtiv-eesti-ralliametnik-uue-hooaja-eel-eestlastel-on-pohjust-uhke-olla",
-      "publishedAt": "2026-12-29T20:36:00.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "Varia",
-      "title": "Merilyn Säde: teavituskampaania üksi ei too alati suuri muutusi",
-      "summary": "Kommunikatsioon aitab selgitada, miks muutust vaja on, tuua osapooled ühise eesmärgi nimel kokku ja muutuste elluviimisel neist ka inimestele teada anda, kirjutab teavituskampaaniatest Merilyn Säde.",
-      "source": "ERR",
-      "url": "https://novaator.err.ee/1610236177/merilyn-sade-teavituskampaania-uksi-ei-too-alati-suuri-muutusi",
-      "publishedAt": "2026-12-29T13:03:00.000Z",
       "summaryMode": "rss"
     }
   ],
