@@ -1,13 +1,31 @@
 {
-  "updatedAt": "2026-12-31T09:26:45.282Z",
+  "updatedAt": "2026-12-31T17:54:44.122Z",
   "items": [
     {
       "category": "Eesti",
-      "title": "Türi vald asus ringhäälingumuuseumi senisest suuremas mahus toetama",
-      "summary": "Ringhäälingumuuseumi püsinäitus jääb ka vähemalt järgmisel aastal Türile, kuigi muuseumi omanikuks olevat mittetulundusühingut juhitakse juba praegu Tallinnast. Türi vald asus muuseumi senisest suuremas mahus toetama.",
+      "title": "Eesti ja Läti rahastavad uuel aastal kaht üle piiri ulatuvat bussiliini",
+      "summary": "Eesti ja Läti rahastavad 2027. aastal ühiselt Valga–Valka ja Pärnu–Ikla–Ainaži–Salacgrīva bussiühendusi, Läti transpordiministeeriumi hinnangul kulub selleks aastas kokku 88 000 eurot.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610237233/turi-vald-asus-ringhaalingumuuseumi-senisest-suuremas-mahus-toetama",
-      "publishedAt": "2026-12-30T19:17:00.000Z",
+      "url": "https://www.err.ee/1610238076/eesti-ja-lati-rahastavad-uuel-aastal-kaht-ule-piiri-ulatuvat-bussiliini",
+      "publishedAt": "2026-12-31T16:52:00.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "Maailm / Euroopa",
+      "title": "Aigro ja Vagul pääsesid Nelja hüppemäe turneel lõppvõistlusele",
+      "summary": "Suusahüppajad Artti Aigro ja Kaimar Vagul pääsesid Nelja hüppemäe turnee teisel osavõistlusel Saksamaal Garmisch-Partenkirchenis reedesele lõppvõistlusele.",
+      "source": "ERR",
+      "url": "https://sport.err.ee/1610238061/aigro-ja-vagul-paasesid-nelja-huppemae-turneel-loppvoistlusele",
+      "publishedAt": "2026-12-31T16:59:00.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "Varia",
+      "title": "Sotsioloog: Eesti riigikaitse vajab inimkesksemat tulevikuvaadet",
+      "summary": "Eesti riigikaitses keskendutakse tulevikust rääkides droonidele, mürskudele ja muudele tehnoloogilistele võimetele. Senisest enam tasuks aga teadvustada, et tulevikku loovad inimesed, kelle käitumine on tehnoloogiast märksa ennustamatum, arutleb Eesti militaarsotsioloog.",
+      "source": "ERR Novaator",
+      "url": "https://novaator.err.ee/1610237893/sotsioloog-eesti-riigikaitse-vajab-inimkesksemat-tulevikuvaadet",
+      "publishedAt": "2026-12-31T10:58:00.000Z",
       "summaryMode": "rss"
     },
     {
@@ -17,24 +35,6 @@
       "source": "ERR",
       "url": "https://www.err.ee/1610237227/wall-streeti-naftaanaluutik-prognoosib-2027-aastaks-suurt-ulepakkumist",
       "publishedAt": "2026-12-30T18:01:00.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "Maailm / Euroopa",
-      "title": "Saks: Ukraina armee võitlusvõime kasvab",
-      "summary": "Julgeolekuekspert Rainer Saks ütles \"Vikerhommikus\", et Ukraina armee võitlusvõime on lõppeval aastal kasvanud ja ballistiliste rakettide kasutuselevõtuga kasvab veelgi.",
-      "source": "ERR",
-      "url": "https://www.err.ee/1610237689/saks-ukraina-armee-voitlusvoime-kasvab",
-      "publishedAt": "2026-12-31T08:08:00.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "Varia",
-      "title": "Troopika pilvisemad ööd mahitavad kliimamuutuse nõiaringi",
-      "summary": "Kui maapinna temperatuur tõuseb, tekib osa troopilisi rünksajupilvi nii maismaa kui ka ookeani kohal päeva asemel öösel, osutab Saksa ja Austraalia teadlaste uuring. Seeläbi tekib nõiaring, kus pilvitul päeval jääb varasemast enam päikesekiirgust maamunale lõksu maapinda soojendama.",
-      "source": "ERR Novaator",
-      "url": "https://novaator.err.ee/1610237779/troopika-pilvisemad-ood-mahitavad-kliimamuutuse-noiaringi",
-      "publishedAt": "2026-12-31T09:10:00.000Z",
       "summaryMode": "rss"
     }
   ],
