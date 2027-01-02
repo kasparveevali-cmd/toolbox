@@ -1,40 +1,40 @@
 {
-  "updatedAt": "2027-01-02T06:16:53.728Z",
+  "updatedAt": "2027-01-02T13:53:56.998Z",
   "items": [
     {
       "category": "Eesti",
-      "title": "Vabatahtlikke on lihtsam tööle leida kui neid tegutsemas hoida",
-      "summary": "Nii Tartu Ülikooli uurimus kui ka praktika näitavad, et vabatahtlikke on lihtsam tööle leida kui neid järjepidevalt tegutsemas hoida. Peamine mure on vabatahtlike ülekoormus, kui liiga palju ülesandeid jääb ühe inimese kanda.",
+      "title": "Välisministeerium soovitab Lähis-Itta mitte minna ja sealviibijail järgida võimude juhiseid",
+      "summary": "Välisministeerium soovitab Eesti kodanikel seoses USA ja Iisraeli uute rünnakutega Iraanile hoiduda praegu Lähis-Itta reisimisest ning seal viibivatel eestlastel täita kohalike võimude ohustusnõuandeid. Ministeeriumis on oma lühiajalise viibimise Lähis-Idas registreerinud üle 60 Eesti kodaniku.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610238373/vabatahtlikke-on-lihtsam-toole-leida-kui-neid-tegutsemas-hoida",
-      "publishedAt": "2027-01-01T15:10:00.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "Maailm / Euroopa",
-      "title": "Kreeka keelab alla 15-aastastel sotsiaalmeedia kasutamise",
-      "summary": "Kreeka kehtestab 2027. aasta algusest alla 15-aastastele sotsiaalmeedia kasutamise keelu. Sellega saab Kreekast esimene Euroopa Liidu riik, mis rakendab sotsiaalmeedia kasutamisele riikliku vanusepiirangu.",
-      "source": "ERR",
-      "url": "https://www.err.ee/1610238436/kreeka-keelab-alla-15-aastastel-sotsiaalmeedia-kasutamise",
-      "publishedAt": "2027-01-01T20:41:00.000Z",
-      "summaryMode": "rss"
-    },
-    {
-      "category": "Varia",
-      "title": "Sotsioloog: Eesti riigikaitse vajab inimkesksemat tulevikuvaadet",
-      "summary": "Eesti riigikaitses keskendutakse tulevikust rääkides droonidele, mürskudele ja muudele tehnoloogilistele võimetele. Senisest enam tasuks aga teadvustada, et tulevikku loovad inimesed, kelle käitumine on tehnoloogiast märksa ennustamatum, arutleb Eesti militaarsotsioloog.",
-      "source": "ERR Novaator",
-      "url": "https://novaator.err.ee/1610237893/sotsioloog-eesti-riigikaitse-vajab-inimkesksemat-tulevikuvaadet",
-      "publishedAt": "2026-12-31T10:58:00.000Z",
+      "url": "https://www.err.ee/1610238652/valisministeerium-soovitab-lahis-itta-mitte-minna-ja-sealviibijail-jargida-voimude-juhiseid",
+      "publishedAt": "2027-01-02T10:10:00.000Z",
       "summaryMode": "rss"
     },
     {
       "category": "USA turud",
-      "title": "Wall Streeti naftaanalüütik prognoosib 2027. aastaks suurt ülepakkumist",
-      "summary": "Naftaanalüütik Kathleen Kelley prognoosis Iraani sõja alguses, et maailm suudab Hormuzi väina sulgemisega üsna kiiresti kohaneda ning tema ennustus osutus õigeks. Nüüd eeldab Kelley, et 2027.",
+      "title": "Vare: Iraani ründamine toob uue hinnatõusu ja on kasuks Venemaale",
+      "summary": "Ameerika Ühendriikide ja Iisraeli uued rünnakud Iraanile põhjustavad uuesti naftahinna tõusu ja sellega ka laiemalt inflatsiooni kiirenemise lääneriikides, mõjutades nii nende sisepoliitikat, mis samas on kasulik Venemaale, mille tulud Ukrainas sõja jätkamiseks kasvavad, rääkis energia- ja…",
       "source": "ERR",
-      "url": "https://www.err.ee/1610237227/wall-streeti-naftaanaluutik-prognoosib-2027-aastaks-suurt-ulepakkumist",
-      "publishedAt": "2026-12-30T18:01:00.000Z",
+      "url": "https://www.err.ee/1610238688/vare-iraani-rundamine-toob-uue-hinnatousu-ja-on-kasuks-venemaale",
+      "publishedAt": "2027-01-02T12:02:00.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "Maailm / Euroopa",
+      "title": "\"Spordipühapäev\" uurib, miks mitmed maletajad leiavad tee pokkerilaua taha",
+      "summary": "Aasta esimeses Vikerraadio spordisaates \"Spordipühapäev\" räägitakse võistluste korraldamisest lumevaesel Otepääl ning arengutest malemaailmas.",
+      "source": "ERR",
+      "url": "https://sport.err.ee/1610238694/spordipuhapaev-uurib-miks-mitmed-maletajad-leiavad-tee-pokkerilaua-taha",
+      "publishedAt": "2027-01-02T11:49:00.000Z",
+      "summaryMode": "rss"
+    },
+    {
+      "category": "Varia",
+      "title": "Audiotuur: 13 lugu teadlastest muusikas",
+      "summary": "Novaator kogus näiteid tuntud või silmapaistvatest teadlastest, kes on tegelenud lisaks uurimistööle ka heliloominguga. Audiotuuril kuuled nii üliõpilaslaule, ökopunki kui ka süntpopi.",
+      "source": "ERR Novaator",
+      "url": "https://novaator.err.ee/1610237803/audiotuur-13-lugu-teadlastest-muusikas",
+      "publishedAt": "2027-01-02T08:10:00.000Z",
       "summaryMode": "rss"
     }
   ],
